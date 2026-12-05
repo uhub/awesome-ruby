@@ -67,8 +67,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [lewagon/setup](https://github.com/lewagon/setup) - Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp
 * [fastruby/fast-ruby](https://github.com/fastruby/fast-ruby) - :dash: Writing Fast Ruby :heart_eyes: -- Collect Common Ruby idioms.
 * [TheOdinProject/theodinproject](https://github.com/TheOdinProject/theodinproject) - Main website for The Odin Project
-* [airbnb/ruby](https://github.com/airbnb/ruby) - Ruby Style Guide
 * [railsbridge/docs](https://github.com/railsbridge/docs) - Curriculum for RailsBridge workshops
+* [airbnb/ruby](https://github.com/airbnb/ruby) - Ruby Style Guide
 * [ankane/the-ultimate-guide-to-ruby-timeouts](https://github.com/ankane/the-ultimate-guide-to-ruby-timeouts) - Timeouts for popular Ruby gems
 * [franzejr/best-ruby](https://github.com/franzejr/best-ruby) - Ruby Tricks, Idiomatic Ruby, Refactoring and Best Practices
 * [brunofacca/zen-rails-security-checklist](https://github.com/brunofacca/zen-rails-security-checklist) - Checklist of security precautions for Ruby on Rails applications.
@@ -96,8 +96,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [ledermann/docker-rails](https://github.com/ledermann/docker-rails) - Dockerize Rails 7 with ActionCable, Webpacker, Stimulus, Elasticsearch, Sidekiq *(archived)*
 * [piscolomo/ruby-patterns](https://github.com/piscolomo/ruby-patterns) - Examples of Patterns in Ruby
 * [kumar91gopi/Algorithms-and-Data-Structures-in-Ruby](https://github.com/kumar91gopi/Algorithms-and-Data-Structures-in-Ruby) - Ruby implementation of Algorithms,Data-structures and programming challenges
-* [dennybritz/rails_startup_template](https://github.com/dennybritz/rails_startup_template) - A startup template for Ruby on Rails 4 applications
 * [brunofacca/zen-rails-base-app](https://github.com/brunofacca/zen-rails-base-app) - Base application for Ruby on Rails 6 projects. Built to minimize the time spent writing boilerplate code and performing repetitive setup tasks.
+* [dennybritz/rails_startup_template](https://github.com/dennybritz/rails_startup_template) - A startup template for Ruby on Rails 4 applications
 * [nickjj/orats](https://github.com/nickjj/orats) - Opinionated rails application templates. *(archived)*
 * [rootstrap/rails_api_base](https://github.com/rootstrap/rails_api_base) - API boilerplate project for Ruby on Rails 8
 * [exercism/ruby](https://github.com/exercism/ruby) - Exercism exercises in Ruby.
@@ -126,7 +126,7 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [jruby/jruby](https://github.com/jruby/jruby) - JRuby, an implementation of Ruby on the JVM
 * [truffleruby/truffleruby](https://github.com/truffleruby/truffleruby) - A high performance implementation of the Ruby programming language, built on GraalVM.
 * [MacRuby/MacRuby](https://github.com/MacRuby/MacRuby) - MacRuby is an implementation of Ruby 1.9 directly on top of Mac OS X core technologies such as the Objective-C runtime and garbage collector, the LLVM compiler infrastructure and the Foundation and ICU frameworks.
-* [natalie-lang/natalie](https://github.com/natalie-lang/natalie) - a work-in-progress Ruby compiler, written in Ruby and C++
+* [natalie-lang/natalie](https://github.com/natalie-lang/natalie) - a work-in-progress Ruby compiler, written in Ruby and Rust
 * [nathansobo/treetop](https://github.com/nathansobo/treetop) - A Ruby-based parsing DSL based on parsing expression grammars.
 * [ruby/ruby.wasm](https://github.com/ruby/ruby.wasm) - ruby.wasm is a collection of WebAssembly ports of the CRuby.
 * [tenderlove/asmrepl](https://github.com/tenderlove/asmrepl) - A REPL for x86-64 assembly language
@@ -168,8 +168,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [rubygems/rubygems.org](https://github.com/rubygems/rubygems.org) - The Ruby community's gem hosting service.
 * [github/pages-gem](https://github.com/github/pages-gem) - A simple Ruby Gem to bootstrap dependencies for setting up and maintaining a local Jekyll environment in sync with GitHub Pages
 * [pivotal/LicenseFinder](https://github.com/pivotal/LicenseFinder) - Find licenses for your project's dependencies.
-* [geminabox/geminabox](https://github.com/geminabox/geminabox) - Really simple rubygem hosting
 * [DomT4/homebrew-autoupdate](https://github.com/DomT4/homebrew-autoupdate) - :tropical_drink: An easy, convenient way to automatically update Homebrew.
+* [geminabox/geminabox](https://github.com/geminabox/geminabox) - Really simple rubygem hosting
 * [oneclick/rubyinstaller](https://github.com/oneclick/rubyinstaller) - RubyInstaller for Windows - Build recipes
 * [openSUSE/open-build-service](https://github.com/openSUSE/open-build-service) - Build and distribute Linux packages from sources in an automatic, consistent and reproducible way #obs
 * [licensee/licensed](https://github.com/licensee/licensed) - A Ruby gem to cache and verify the licenses of dependencies
@@ -194,8 +194,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [egonSchiele/contracts.ruby](https://github.com/egonSchiele/contracts.ruby) - Contracts for Ruby.
 * [PaulTaykalo/swift-scripts](https://github.com/PaulTaykalo/swift-scripts) - Some useful scripts for swift developers
 * [ruby-formatter/rufo](https://github.com/ruby-formatter/rufo) - The Ruby Formatter
-* [rubocop/rubocop-rails](https://github.com/rubocop/rubocop-rails) - A RuboCop extension focused on enforcing Rails best practices and coding conventions.
 * [Shopify/tapioca](https://github.com/Shopify/tapioca) - The swiss army knife of RBI generation
+* [rubocop/rubocop-rails](https://github.com/rubocop/rubocop-rails) - A RuboCop extension focused on enforcing Rails best practices and coding conventions.
 * [rubocop/rubocop-rspec](https://github.com/rubocop/rubocop-rspec) - Code style checking for RSpec files.
 * [ruby/typeprof](https://github.com/ruby/typeprof) - An experimental type-level Ruby interpreter for testing and understanding Ruby code
 * [makaroni4/sandi_meter](https://github.com/makaroni4/sandi_meter) - Static analysis tool for checking Ruby code for Sandi Metz' rules.
@@ -220,8 +220,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [deivid-rodriguez/byebug](https://github.com/deivid-rodriguez/byebug) - Debugging in Ruby
 * [peek/peek](https://github.com/peek/peek) - Take a peek into your Rails applications.
 * [tmm1/stackprof](https://github.com/tmm1/stackprof) - a sampling call-stack profiler for ruby 2.2+
-* [ruby-prof/ruby-prof](https://github.com/ruby-prof/ruby-prof) - A ruby profiler. See https://ruby-prof.github.io for more information.
 * [deivid-rodriguez/pry-byebug](https://github.com/deivid-rodriguez/pry-byebug) - Step-by-step debugging and stack navigation in Pry
+* [ruby-prof/ruby-prof](https://github.com/ruby-prof/ruby-prof) - A ruby profiler. See https://ruby-prof.github.io for more information.
 * [SamSaffron/memory_profiler](https://github.com/SamSaffron/memory_profiler) - memory_profiler for ruby
 * [tmm1/rbtrace](https://github.com/tmm1/rbtrace) - like strace, but for ruby code
 * [ruby/debug](https://github.com/ruby/debug) - Debugging functionality for Ruby
@@ -302,12 +302,12 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [excon/excon](https://github.com/excon/excon) - Usable, fast, simple HTTP 1.1 for Ruby
 * [Shopify/shopify-api-ruby](https://github.com/Shopify/shopify-api-ruby) - ShopifyAPI is a lightweight gem for accessing the Shopify admin REST and GraphQL web services.
 * [NARKOZ/gitlab](https://github.com/NARKOZ/gitlab) - Ruby wrapper and CLI for the GitLab REST API
-* [janko/down](https://github.com/janko/down) - Streaming downloads using Net::HTTP, http.rb or HTTPX
+* [janko/down](https://github.com/janko/down) - Streaming downloads using net/http, http.rb or HTTPX
 * [balvig/spyke](https://github.com/balvig/spyke) - Interact with REST services in an ActiveRecord-like manner
 * [restforce/restforce](https://github.com/restforce/restforce) - A Ruby client for the Salesforce REST API.
 * [hexgnu/linkedin](https://github.com/hexgnu/linkedin) - Ruby wrapper for the LinkedIn API
-* [tansengming/stripe-rails](https://github.com/tansengming/stripe-rails) - A Rails Engine for integrating with Stripe
 * [claudiob/yt](https://github.com/claudiob/yt) - The reliable YouTube API Ruby client
+* [tansengming/stripe-rails](https://github.com/tansengming/stripe-rails) - A Rails Engine for integrating with Stripe
 * [guilhermesad/rspotify](https://github.com/guilhermesad/rspotify) - A ruby wrapper for the Spotify Web API
 * [chloerei/alipay](https://github.com/chloerei/alipay) - Unofficial alipay ruby gem
 * [jeremytregunna/ruby-trello](https://github.com/jeremytregunna/ruby-trello) - Implementation of the Trello API for Ruby
@@ -391,8 +391,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [jbox-web/ajax-datatables-rails](https://github.com/jbox-web/ajax-datatables-rails) - A wrapper around DataTable's ajax methods that allow synchronization with server-side pagination in a Rails app
 * [clearwater-rb/clearwater](https://github.com/clearwater-rb/clearwater) - Component-based Ruby front-end framework
 * [primer/view_components](https://github.com/primer/view_components) - ViewComponents for the Primer Design System
-* [matestack/matestack-ui-core](https://github.com/matestack/matestack-ui-core) - Component based web UIs in pure Ruby for Rails. Boost your productivity & easily create component based web UIs in pure Ruby.
 * [zetachang/react.rb](https://github.com/zetachang/react.rb) - Opal Ruby wrapper of React.js library.
+* [matestack/matestack-ui-core](https://github.com/matestack/matestack-ui-core) - Component based web UIs in pure Ruby for Rails. Boost your productivity & easily create component based web UIs in pure Ruby.
 * [styd/apexcharts.rb](https://github.com/styd/apexcharts.rb) - Beautiful and interactive visualizations for your ruby web pages powered by ApexCharts.JS. :bar_chart:
 * [Sology/smart_listing](https://github.com/Sology/smart_listing) - Ruby on Rails data listing gem with built-in sorting, filtering and in-place editing.
 * [lassebunk/metamagic](https://github.com/lassebunk/metamagic) - Simple Ruby on Rails plugin for creating meta tags.
@@ -483,8 +483,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [Dynamoid/dynamoid](https://github.com/Dynamoid/dynamoid) - Ruby ORM for Amazon's DynamoDB.
 * [maxdemarzi/neography](https://github.com/maxdemarzi/neography) - A thin Ruby wrapper to the Neo4j Rest API
 * [rtomayko/replicate](https://github.com/rtomayko/replicate) - Dump and load relational objects between Ruby environments. *(archived)*
-* [toptal/database_validations](https://github.com/toptal/database_validations) - Database validations for ActiveRecord
 * [evilmartians/evil-seed](https://github.com/evilmartians/evil-seed) - A Gem for creating partial anonymized dumps of your database using your app model relations.
+* [toptal/database_validations](https://github.com/toptal/database_validations) - Database validations for ActiveRecord
 * [LendingHome/zero_downtime_migrations](https://github.com/LendingHome/zero_downtime_migrations) - Zero downtime migrations with ActiveRecord 3+ and PostgreSQL *(archived)*
 * [cequel/cequel](https://github.com/cequel/cequel) - Ruby ORM for Cassandra with CQL3
 * [rkrage/pg_party](https://github.com/rkrage/pg_party) - ActiveRecord PostgreSQL Partitioning
@@ -502,16 +502,16 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [tilo/smarter_csv](https://github.com/tilo/smarter_csv) - Fastest end-to-end CSV ingestion for Ruby (with C acceleration). SmarterCSV auto-detects formats, applies smart defaults, and returns Rails-ready hashes for seamless use with ActiveRecord, Sidekiq, parallel jobs, and S3 pipelines — even for messy user-uploaded real-world data.
 * [jsonapi-serializer/jsonapi-serializer](https://github.com/jsonapi-serializer/jsonapi-serializer) - A fast JSON:API serializer for Ruby (fork of Netflix/fast_jsonapi)
 * [westonganger/spreadsheet_architect](https://github.com/westonganger/spreadsheet_architect) - Spreadsheet Architect is a library that allows you to create XLSX, ODS, or CSV spreadsheets super easily from ActiveRecord relations, plain Ruby objects, or tabular data.
-* [amatsuda/jb](https://github.com/amatsuda/jb) - A simple and fast JSON API template engine for Ruby on Rails
 * [procore-oss/blueprinter](https://github.com/procore-oss/blueprinter) - Simple, Fast, and Declarative Serialization Library for Ruby
+* [amatsuda/jb](https://github.com/amatsuda/jb) - A simple and fast JSON API template engine for Ruby on Rails
 * [okuramasafumi/alba](https://github.com/okuramasafumi/alba) - Alba is a JSON serializer for Ruby, JRuby and TruffleRuby.
 * [yorickpeterse/oga](https://github.com/yorickpeterse/oga) - Oga is an XML/HTML parser written in Ruby. *(archived)*
 * [zdavatz/spreadsheet](https://github.com/zdavatz/spreadsheet) - The Ruby Spreadsheet by ywesee GmbH
 * [msgpack/msgpack-ruby](https://github.com/msgpack/msgpack-ruby) - MessagePack implementation for Ruby / msgpack.org[Ruby]
 * [ruby/json](https://github.com/ruby/json) - JSON implementation for Ruby
 * [kgiszczak/shale](https://github.com/kgiszczak/shale) - Shale is a Ruby object mapper and serializer for JSON, YAML, TOML, CSV and XML. It allows you to parse JSON, YAML, TOML, CSV and XML data and convert it into Ruby data structures, as well as serialize data structures into JSON, YAML, TOML, CSV or XML.
-* [dmendel/bindata](https://github.com/dmendel/bindata) - BinData - Reading and Writing Binary Data in Ruby
 * [caxlsx/caxlsx](https://github.com/caxlsx/caxlsx) - xlsx generation with charts, images, automated column width, customizable styles and full schema validation. Axlsx excels at helping you generate beautiful Office Open XML Spreadsheet documents without having to understand the entire ECMA specification. Check out the README for some examples of how easy it is. Best of all, you can validate your xlsx file before serialization so you know for sure that anything generated is going to load on your client's machine.
+* [dmendel/bindata](https://github.com/dmendel/bindata) - BinData - Reading and Writing Binary Data in Ruby
 * [yosiat/panko_serializer](https://github.com/yosiat/panko_serializer) - High Performance JSON Serialization for ActiveRecord & Ruby Objects
 * [pcreux/csv-importer](https://github.com/pcreux/csv-importer) - CSV Import for humans on Ruby / Ruby on Rails
 * [ruby/psych](https://github.com/ruby/psych) - A libyaml wrapper for Ruby
@@ -606,7 +606,6 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [ankane/chartkick](https://github.com/ankane/chartkick) - Create beautiful JavaScript charts with one line of Ruby
 * [red-data-tools/YouPlot](https://github.com/red-data-tools/YouPlot) - A command line tool that draw plots on the terminal.
 * [thbar/kiba](https://github.com/thbar/kiba) - Data processing & ETL framework for Ruby
-* [Multiwoven/multiwoven](https://github.com/Multiwoven/multiwoven) - 🔥🔥🔥 Open source Reverse ETL - alternative to hightouch and census.
 * [assaf/vanity](https://github.com/assaf/vanity) - Experiment Driven Development for Ruby *(archived)*
 * [topfunky/gruff](https://github.com/topfunky/gruff) - Gruff graphing library for Ruby
 * [SciRuby/daru](https://github.com/SciRuby/daru) - Data Analysis in RUby
@@ -619,6 +618,7 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [infochimps-labs/wukong](https://github.com/infochimps-labs/wukong) - Ruby on Hadoop: Efficient, effective Hadoop streaming & bulk data processing. Write micro scripts for terabyte-scale data
 * [ruport/ruport](https://github.com/ruport/ruport) - Ruby Reports : Making your reporting life suck less, through Ruby
 * [clbustos/statsample](https://github.com/clbustos/statsample) - A suite for basic and advanced statistics on Ruby.
+* [Multiwoven/multiwoven](https://github.com/Multiwoven/multiwoven) - 🔥🔥🔥 Open source Reverse ETL - alternative to hightouch and census.
 
 ## Networking and Distributed
 
@@ -631,8 +631,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [weppos/whois](https://github.com/weppos/whois) - An intelligent — pure Ruby — WHOIS client and parser.
 * [faye/faye-websocket-ruby](https://github.com/faye/faye-websocket-ruby) - Standards-compliant WebSocket client and server
 * [net-ssh/net-ssh](https://github.com/net-ssh/net-ssh) - Pure Ruby implementation of an SSH (protocol 2) client
-* [igrigorik/http-2](https://github.com/igrigorik/http-2) - Pure Ruby implementation of HTTP/2 protocol
 * [mailman/mailman](https://github.com/mailman/mailman) - An incoming mail processing microframework in Ruby *(archived)*
+* [igrigorik/http-2](https://github.com/igrigorik/http-2) - Pure Ruby implementation of HTTP/2 protocol
 * [dcparker/ruby-gmail](https://github.com/dcparker/ruby-gmail) - A Rubyesque interface to Gmail. Connect to Gmail via IMAP and manipulate emails and labels. Send email with your Gmail account via SMTP. Includes full support for parsing and generating MIME messages.
 * [socketry/rubydns](https://github.com/socketry/rubydns) - A DSL for building fun, high-performance DNS servers.
 * [cjheath/geoip](https://github.com/cjheath/geoip) - The Ruby gem for querying Maxmind.com's GeoIP database, which returns the geographic location of a server given its IP address
@@ -761,8 +761,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
 * [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) - GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com
 * [forem/forem](https://github.com/forem/forem) - For empowering community 🌱
-* [postalserver/postal](https://github.com/postalserver/postal) - 📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail
 * [opf/openproject](https://github.com/opf/openproject) - OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
+* [postalserver/postal](https://github.com/postalserver/postal) - 📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail
 * [spree/spree](https://github.com/spree/spree) - Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.
 * [gollum/gollum](https://github.com/gollum/gollum) - A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content.
 * [diaspora/diaspora](https://github.com/diaspora/diaspora) - A privacy-aware, distributed, open source social network.
@@ -778,20 +778,20 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [ruby-china/homeland](https://github.com/ruby-china/homeland) - :circus_tent: An open source forum/community system based on Rails, developed based on Ruby China.
 * [fatfreecrm/fat_free_crm](https://github.com/fatfreecrm/fat_free_crm) - Ruby on Rails CRM platform
 * [pglombardo/PasswordPusher](https://github.com/pglombardo/PasswordPusher) - 🔐 Securely share sensitive information with automatic expiration & deletion after a set number of views or duration. Track who, what and when with full audit logs.
-* [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) - The Rails application that powers OpenStreetMap
 * [danbooru/danbooru](https://github.com/danbooru/danbooru) - A taggable image board written in Rails.
+* [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) - The Rails application that powers OpenStreetMap
 * [comfy/comfortable-mexican-sofa](https://github.com/comfy/comfortable-mexican-sofa) - ComfortableMexicanSofa is a powerful Ruby on Rails 5.2+ CMS (Content Management System) Engine
 * [edavis10/redmine](https://github.com/edavis10/redmine) - Redmine is a flexible project management web application written using Ruby on Rails framework. http://github.com/edavis10/redmine is the official git mirror of the svn repository
 * [nanoc/nanoc](https://github.com/nanoc/nanoc) - A powerful web publishing system
-* [publify/publify](https://github.com/publify/publify) - A self hosted Web publishing platform on Rails.
 * [decidim/decidim](https://github.com/decidim/decidim) - The participatory democracy framework. A generator and multiple gems made with Ruby on Rails
+* [publify/publify](https://github.com/publify/publify) - A self hosted Web publishing platform on Rails.
 * [joeyates/imap-backup](https://github.com/joeyates/imap-backup) - Backup and Migrate IMAP Email Accounts
 * [24pullrequests/24pullrequests](https://github.com/24pullrequests/24pullrequests) - :christmas_tree: Giving back to open source for the holidays
 * [ifmeorg/ifme](https://github.com/ifmeorg/ifme) - Free, open source mental health communication web app to share experiences with loved ones
 * [catarse/catarse](https://github.com/catarse/catarse) - The first open source crowdfunding platform for creative projects in the world *(archived)*
 * [thredded/thredded](https://github.com/thredded/thredded) - The best Rails forums engine ever.
-* [insoshi/insoshi](https://github.com/insoshi/insoshi) - An open source social networking platform in Ruby on Rails
 * [consuldemocracy/consuldemocracy](https://github.com/consuldemocracy/consuldemocracy) - Consul Democracy - Open Government and E-Participation Web Software
+* [insoshi/insoshi](https://github.com/insoshi/insoshi) - An open source social networking platform in Ruby on Rails
 * [codetriage/CodeTriage](https://github.com/codetriage/CodeTriage) - Discover the best way to get started contributing to Open Source projects
 * [seven1m/onebody](https://github.com/seven1m/onebody) - private member portal for churches, built with Ruby on Rails *(archived)*
 * [github-education-resources/classroom](https://github.com/github-education-resources/classroom) - GitHub Classroom automates repository creation and access control, making it easy for teachers to distribute starter code and collect assignments on GitHub. *(archived)*
@@ -812,10 +812,10 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [wearefine/fae](https://github.com/wearefine/fae) - CMS for Rails. For Reals.
 * [hibiken/stories](https://github.com/hibiken/stories) - Medium clone built with Ruby on Rails *(archived)*
 * [xaviershay/enki](https://github.com/xaviershay/enki) - A Ruby on Rails blogging app for the fashionable developer. It's better than Mephisto or SimpleLog
+* [usetrmnl/terminus](https://github.com/usetrmnl/terminus) - The flagship TRMNL BYOS application.
 * [joemasilotti/railsdevs.com](https://github.com/joemasilotti/railsdevs.com) - The reverse job board for Ruby on Rails developers. *(archived)*
 * [annict/annict](https://github.com/annict/annict) - A platform for anime addicts.
 * [meme-search/meme-search](https://github.com/meme-search/meme-search) - The open source Meme Search Engine and Finder. Free and built to self-host locally with Python, Ruby, and Docker.
-* [usetrmnl/terminus](https://github.com/usetrmnl/terminus) - The flagship TRMNL BYOS application.
 * [klausmeyer/docker-registry-browser](https://github.com/klausmeyer/docker-registry-browser) - Web Interface for the Docker Registry HTTP API V2
 * [etewiah/property_web_builder](https://github.com/etewiah/property_web_builder) - Create a fully featured real estate website on Rails in minutes! ⛺
 * [daqing/rabel](https://github.com/daqing/rabel) - An open-source web forum built on the Ruby on Rails framework.
@@ -912,8 +912,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [nathanl/authority](https://github.com/nathanl/authority) - *CURRENTLY UNMAINTAINED*. Authority helps you authorize actions in your Rails app. It's ORM-neutral and has very little fancy syntax; just group your models under one or more Authorizer classes and write plain Ruby methods on them. *(archived)*
 * [SAML-Toolkits/ruby-saml](https://github.com/SAML-Toolkits/ruby-saml) - SAML SSO for Ruby
 * [benbalter/jekyll-auth](https://github.com/benbalter/jekyll-auth) - A simple way to use GitHub OAuth to serve a protected Jekyll site to your GitHub organization *(archived)*
-* [chaps-io/access-granted](https://github.com/chaps-io/access-granted) - Multi-role and whitelist based authorization gem for Rails (and not only Rails!)
 * [cedarcode/webauthn-ruby](https://github.com/cedarcode/webauthn-ruby) - WebAuthn ruby server library ― Make your Ruby/Rails web server become a conformant WebAuthn Relying Party
+* [chaps-io/access-granted](https://github.com/chaps-io/access-granted) - Multi-role and whitelist based authorization gem for Rails (and not only Rails!)
 * [ruby-oauth/oauth](https://github.com/ruby-oauth/oauth) - 🔑 A Ruby wrapper for OAuth 1.0, and 1.0a protocols; clients & servers
 * [devise-security/devise-security](https://github.com/devise-security/devise-security) - A security extension for devise, meeting industry-standard security demands for web applications.
 * [rubycas/rubycas-server](https://github.com/rubycas/rubycas-server) - Provides single sign-on authentication for web applications, implementing the server-end of Jasig's CAS protocol.
@@ -1020,8 +1020,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [ianks/octodown](https://github.com/ianks/octodown) - Github markdown previewing straight from your shell.
 * [nhmood/watson-ruby](https://github.com/nhmood/watson-ruby) - inline issue manager
 * [grosser/pru](https://github.com/grosser/pru) - Pipeable Ruby - forget about grep / sed / awk / wc ... use pure, readable Ruby!
-* [tj/pomo](https://github.com/tj/pomo) - Ruby Pomodoro app for the command-line (time / task management)
 * [adamwiggins/rush](https://github.com/adamwiggins/rush) - Ruby replacement for bash+ssh
+* [tj/pomo](https://github.com/tj/pomo) - Ruby Pomodoro app for the command-line (time / task management)
 * [davetron5000/optparse-plus](https://github.com/davetron5000/optparse-plus) - Start your command line scripts off right in Ruby
 * [pawurb/termit](https://github.com/pawurb/termit) - Translations with speech synthesis in your terminal as a ruby gem *(archived)*
 * [cbbrowne/tpp](https://github.com/cbbrowne/tpp) - Text Powerpoint
@@ -1096,8 +1096,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [tom-lord/regexp-examples](https://github.com/tom-lord/regexp-examples) - Generate strings that match a given regular expression
 * [judofyr/temple](https://github.com/judofyr/temple) - Template compilation framework in Ruby
 * [r18n/r18n](https://github.com/r18n/r18n) - I18n tool to translate your Ruby application.
-* [usmanbashir/haikunator](https://github.com/usmanbashir/haikunator) - Heroku-like random name generator.
 * [bhollis/maruku](https://github.com/bhollis/maruku) - A pure-Ruby Markdown-superset interpreter (Official Repo). *(archived)*
+* [usmanbashir/haikunator](https://github.com/usmanbashir/haikunator) - Heroku-like random name generator.
 * [yaroslav/russian](https://github.com/yaroslav/russian) - Russian language support for Ruby and Rails: localization, date and time handling, pluralization, and improved Russian language support in Rails. | Поддержка русского языка для Ruby и Rails: локализация, работа с датой и временем, плюрализация, локализация, улучшенная поддержка русского языка в Rails.
 * [bmuller/gender_detector](https://github.com/bmuller/gender_detector) - Get gender from first name in Ruby.
 * [rtomayko/rocco](https://github.com/rtomayko/rocco) - Rocco is Docco in Ruby *(archived)*
@@ -1179,14 +1179,14 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [leereilly/swot](https://github.com/leereilly/swot) - Archived — SWOT delighted millions of students with GitHub discounts and saved bazillions of review hours. Follow JetBrains/swot for future updates. *(archived)*
 * [carmen-ruby/carmen](https://github.com/carmen-ruby/carmen) - A repository of geographic regions for Ruby
 * [avdi/naught](https://github.com/avdi/naught) - A toolkit for building Null Object classes in Ruby
-* [dry-rb/dry-monads](https://github.com/dry-rb/dry-monads) - Useful, common monads in idiomatic Ruby
 * [dry-rb/dry-types](https://github.com/dry-rb/dry-types) - Flexible type system for Ruby with coercions and constraints
+* [dry-rb/dry-monads](https://github.com/dry-rb/dry-monads) - Useful, common monads in idiomatic Ruby
 * [adomokos/light-service](https://github.com/adomokos/light-service) - Series of Actions with an emphasis on simplicity.
 * [state-machines/state_machines](https://github.com/state-machines/state_machines) - Adds support for creating state machines for attributes on any Ruby class
 * [rubyworks/facets](https://github.com/rubyworks/facets) - Ruby Facets
 * [sunny/actor](https://github.com/sunny/actor) - Composable Ruby service objects
-* [nebulab/simple_command](https://github.com/nebulab/simple_command) - A simple, standardized way to build and use Service Objects (aka Commands) in Ruby
 * [liufengyun/hashdiff](https://github.com/liufengyun/hashdiff) - Hashdiff is a ruby library to to compute the smallest difference between two hashes
+* [nebulab/simple_command](https://github.com/nebulab/simple_command) - A simple, standardized way to build and use Service Objects (aka Commands) in Ruby
 * [apneadiving/waterfall](https://github.com/apneadiving/waterfall) - A slice of functional programming to chain ruby services and blocks, thus providing a new approach to flow control. Make them flow!
 * [tomstuart/monads](https://github.com/tomstuart/monads) - Simple Ruby implementations of some common monads.
 * [sferik/active_emoji](https://github.com/sferik/active_emoji) - A collection of emoji aliases for core Ruby methods
@@ -1200,18 +1200,19 @@ A curated list of awesome Ruby frameworks, libraries and software.
 
 ## Other
 
-* [mastodon/mastodon](https://github.com/mastodon/mastodon) - Your self-hosted, globally interconnected microblogging community
 * [huginn/huginn](https://github.com/huginn/huginn) - Create agents that monitor and act on your behalf. Your agents are standing by!
-* [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) - API Documentation Browser
+* [mastodon/mastodon](https://github.com/mastodon/mastodon) - Your self-hosted, globally interconnected microblogging community
 * [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) - Metasploit Framework
+* [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) - API Documentation Browser
 * [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineering-blogs) - A curated list of engineering blogs
 * [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) - A curated list of awesome awesomeness
 * [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) - A collaborative list of awesome Swift libraries and resources. Feel free to contribute!
 * [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) - 🍻 Default casks (upstream binary packages) for the package manager for everywhere
 * [docusealco/docuseal](https://github.com/docusealco/docuseal) - Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
+* [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone)
+* [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) - :city_sunrise: A collection of links for free stock photography, video and Illustration websites
 * [CocoaPods/CocoaPods](https://github.com/CocoaPods/CocoaPods) - The Cocoa Dependency Manager.
 * [basecamp/kamal](https://github.com/basecamp/kamal) - Deploy web apps anywhere.
-* [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) - :city_sunrise: A collection of links for free stock photography, video and Illustration websites
 * [mame/quine-relay](https://github.com/mame/quine-relay) - An uroboros program with 100+ programming languages
 * [github-linguist/linguist](https://github.com/github-linguist/linguist) - Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
 * [tmuxinator/tmuxinator](https://github.com/tmuxinator/tmuxinator) - Manage complex tmux sessions easily
@@ -1220,17 +1221,16 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [jordansissel/fpm](https://github.com/jordansissel/fpm) - Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.
 * [DeathKing/Learning-SICP](https://github.com/DeathKing/Learning-SICP) - MIT视频公开课《计算机程序的构造和解释》中文化项目及课程学习资料搜集。
 * [Freika/dawarich](https://github.com/Freika/dawarich) - Your favorite self-hostable alternative to Google Timeline (Google Location History)
-* [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone)
-* [teamcapybara/capybara](https://github.com/teamcapybara/capybara) - Acceptance test framework for web applications
 * [antiwork/gumroad](https://github.com/antiwork/gumroad) - See what sticks
+* [teamcapybara/capybara](https://github.com/teamcapybara/capybara) - Acceptance test framework for web applications
 * [wpscanteam/wpscan](https://github.com/wpscanteam/wpscan) - WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com
 * [thoughtbot/guides](https://github.com/thoughtbot/guides) - A guide for programming in style.
 * [freeCodeCamp/how-to-contribute-to-open-source](https://github.com/freeCodeCamp/how-to-contribute-to-open-source) - A guide to contributing to open source
 * [imathis/octopress](https://github.com/imathis/octopress) - Octopress is an obsessively designed framework for Jekyll blogging. It’s easy to configure and easy to deploy. Sweet huh?
 * [thoughtbot/paperclip](https://github.com/thoughtbot/paperclip) - Easy file attachment management for ActiveRecord *(archived)*
+* [community/community](https://github.com/community/community) - Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!
 * [thoughtbot/bourbon](https://github.com/thoughtbot/bourbon) - A Lightweight Sass Tool Set *(archived)*
 * [ankane/pghero](https://github.com/ankane/pghero) - A performance dashboard for Postgres
-* [community/community](https://github.com/community/community) - Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!
 * [chef/chef](https://github.com/chef/chef) - Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is configured, deployed and managed across any environment, at any scale
 * [puppetlabs/puppet](https://github.com/puppetlabs/puppet) - Server automation framework and application
 * [railsadminteam/rails_admin](https://github.com/railsadminteam/rails_admin) - RailsAdmin is a Rails engine that provides an easy-to-use interface for managing your data
@@ -1248,34 +1248,35 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [guard/guard](https://github.com/guard/guard) - Guard is a command line tool to easily handle events on file system modifications.
 * [ddollar/foreman](https://github.com/ddollar/foreman) - Manage Procfile-based applications
 * [felixonmars/dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) - Chinese-specific configuration to improve your favorite DNS server. Best partner for chnroutes.
-* [vcr/vcr](https://github.com/vcr/vcr) - Record your test suite's HTTP interactions and replay them during future test runs for fast, deterministic, accurate tests.
 * [redmine/redmine](https://github.com/redmine/redmine) - Mirror of redmine code source - Official Subversion repository is at https://svn.redmine.org/redmine - contact: @vividtone or maeda (at) farend (dot) jp
+* [vcr/vcr](https://github.com/vcr/vcr) - Record your test suite's HTTP interactions and replay them during future test runs for fast, deterministic, accurate tests.
 * [github/markup](https://github.com/github/markup) - Determines which markup library to use to render a content file (e.g. README) on GitHub
 * [venmo/synx](https://github.com/venmo/synx) - A command-line tool that reorganizes your Xcode project folder to match your Xcode groups
-* [progit/progit](https://github.com/progit/progit) - Pro Git Book Content, 1st Edition - This content is deprecated. See 2nd edition at [progit2](https://github.com/progit/progit2) *(archived)*
 * [hartator/wayback-machine-downloader](https://github.com/hartator/wayback-machine-downloader) - Download an entire website from the Wayback Machine.
+* [progit/progit](https://github.com/progit/progit) - Pro Git Book Content, 1st Edition - This content is deprecated. See 2nd edition at [progit2](https://github.com/progit/progit2) *(archived)*
 * [lostisland/faraday](https://github.com/lostisland/faraday) - Simple, but flexible HTTP client library, with support for multiple backends.
 * [square/maximum-awesome](https://github.com/square/maximum-awesome) - Config files for vim and tmux.
 * [coorasse/cancancan](https://github.com/coorasse/cancancan) - The authorization Gem for Ruby on Rails.
 * [rspec/rspec-rails](https://github.com/rspec/rspec-rails) - RSpec for Rails 7+
-* [rails/webpacker](https://github.com/rails/webpacker) - Use Webpack to manage app-like JavaScript modules in Rails
 * [rails/thor](https://github.com/rails/thor) - Thor is a toolkit for building powerful command-line interfaces.
+* [rails/webpacker](https://github.com/rails/webpacker) - Use Webpack to manage app-like JavaScript modules in Rails
+* [hahwul/WebHackersWeapons](https://github.com/hahwul/WebHackersWeapons) - ⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting
 * [formtastic/formtastic](https://github.com/formtastic/formtastic) - A Rails form builder plugin with semantically rich and accessible markup.
 * [shakacode/react_on_rails](https://github.com/shakacode/react_on_rails) - Integration of React + Webpack + Rails including server-side rendering of React, enabling a better developer experience and faster client performance.
 * [rails-api/rails-api](https://github.com/rails-api/rails-api) - Rails for API only applications
-* [hahwul/WebHackersWeapons](https://github.com/hahwul/WebHackersWeapons) - ⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting
 * [mbleigh/acts-as-taggable-on](https://github.com/mbleigh/acts-as-taggable-on) - A tagging plugin for Rails applications that allows for custom tagging along dynamic contexts.
-* [react-native-config/react-native-config](https://github.com/react-native-config/react-native-config) - Bring some 12 factor love to your mobile apps!
 * [github/explore](https://github.com/github/explore) - Community-curated topic and collection pages on GitHub
+* [react-native-config/react-native-config](https://github.com/react-native-config/react-native-config) - Bring some 12 factor love to your mobile apps!
+* [basecamp/once-campfire](https://github.com/basecamp/once-campfire) - Super simple group chat, without a subscription
 * [lolcommits/lolcommits](https://github.com/lolcommits/lolcommits) - :camera: git-based selfies for software developers
 * [bbc/wraith](https://github.com/bbc/wraith) - Wraith — A responsive screenshot comparison tool *(archived)*
-* [basecamp/once-campfire](https://github.com/basecamp/once-campfire) - Super simple group chat, without a subscription
 * [ankane/blazer](https://github.com/ankane/blazer) - Business intelligence made simple
 * [SteveLTN/https-portal](https://github.com/SteveLTN/https-portal) - A fully automated HTTPS server powered by Nginx, Let's Encrypt and Docker.
 * [nomad-cli/shenzhen](https://github.com/nomad-cli/shenzhen) - CLI for Building & Distributing iOS Apps (.ipa Files) *(archived)*
 * [activemerchant/active_merchant](https://github.com/activemerchant/active_merchant) - Active Merchant is a simple payment abstraction library extracted from Shopify. The aim of the project is to feel natural to Ruby users and to abstract as many parts as possible away from the user to offer a consistent interface across all supported gateways.
 * [ankane/ahoy](https://github.com/ankane/ahoy) - Simple, powerful, first-party analytics for Rails
 * [ankane/strong_migrations](https://github.com/ankane/strong_migrations) - Catch unsafe migrations in development
+* [seyhunak/twitter-bootstrap-rails](https://github.com/seyhunak/twitter-bootstrap-rails) - Twitter Bootstrap for Rails 8
 * [rails/jbuilder](https://github.com/rails/jbuilder) - Jbuilder: generate JSON objects with a Builder-style DSL
 * [thoughtbot/neat](https://github.com/thoughtbot/neat) - A fluid and flexible grid Sass framework *(archived)*
 * [dtan4/terraforming](https://github.com/dtan4/terraforming) - Export existing AWS resources to Terraform style (tf, tfstate) / No longer actively maintained *(archived)*
@@ -1294,22 +1295,22 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [stefankroes/ancestry](https://github.com/stefankroes/ancestry) - Organise ActiveRecord model into a tree structure
 * [ryanb/letter_opener](https://github.com/ryanb/letter_opener) - Preview mail in the browser instead of sending.
 * [haml/haml](https://github.com/haml/haml) - HTML Abstraction Markup Language - A Markup Haiku
-* [fnando/i18n-js](https://github.com/fnando/i18n-js) - It's a small library to provide the I18n translations on the Javascript. It comes with Rails support.
 * [defunkt/gist](https://github.com/defunkt/gist) - Potentially the best command line gister.
+* [fnando/i18n-js](https://github.com/fnando/i18n-js) - It's a small library to provide the I18n translations on the Javascript. It comes with Rails support.
 * [feedbin/feedbin](https://github.com/feedbin/feedbin) - A nice place to read on the web.
 * [openblockchains/awesome-blockchains](https://github.com/openblockchains/awesome-blockchains) - A collection about awesome blockchains - open distributed public databases w/ crypto hashes incl. git ;-). Blockchains are the new tulips :tulip::tulip::tulip:. Distributed is the new centralized.
 * [trogdoro/xiki](https://github.com/trogdoro/xiki) - A shell console with GUI features
 * [laserlemon/figaro](https://github.com/laserlemon/figaro) - Simple Rails app configuration
-* [sds/scss-lint](https://github.com/sds/scss-lint) - Configurable tool for writing clean, consistent SCSS
 * [ytti/oxidized](https://github.com/ytti/oxidized) - Oxidized is a network device configuration backup tool. It's a RANCID replacement!
+* [sds/scss-lint](https://github.com/sds/scss-lint) - Configurable tool for writing clean, consistent SCSS
 * [hpyhacking/peatio](https://github.com/hpyhacking/peatio) - An open-source assets exchange.
 * [roidrage/lograge](https://github.com/roidrage/lograge) - An attempt to tame Rails' default policy to log everything.
 * [lynndylanhurley/devise_token_auth](https://github.com/lynndylanhurley/devise_token_auth) - Token based authentication for Rails JSON APIs. Designed to work with jToker and ng-token-auth.
 * [EugenMayer/docker-sync](https://github.com/EugenMayer/docker-sync) - Run your application at full speed while syncing your code for development, finally empowering you to utilize docker for development under OSX/Windows/*Linux
 * [livoras/blog](https://github.com/livoras/blog) - Too young, too simple. Sometimes, naive.
 * [ankane/pgsync](https://github.com/ankane/pgsync) - Sync data from one Postgres database to another
-* [collectiveidea/interactor](https://github.com/collectiveidea/interactor) - Interactor provides a common interface for performing complex user interactions.
 * [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date) - Informative site with EoL dates of everything
+* [collectiveidea/interactor](https://github.com/collectiveidea/interactor) - Interactor provides a common interface for performing complex user interactions.
 * [in3rsha/sha256-animation](https://github.com/in3rsha/sha256-animation) - Animation of the SHA-256 hash function in your terminal.
 * [oa414/objc-zen-book-cn](https://github.com/oa414/objc-zen-book-cn) - ObjC Zen Book 中文翻译
 * [sketchplugins/plugin-directory](https://github.com/sketchplugins/plugin-directory) - Official Sketch Plugin directory
@@ -1322,43 +1323,43 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [RolifyCommunity/rolify](https://github.com/RolifyCommunity/rolify) - Role management library with resource scoping
 * [apigy/selfstarter](https://github.com/apigy/selfstarter) - Roll your own crowdfunding
 * [collabnix/kubelabs](https://github.com/collabnix/kubelabs) - Get Started with Kubernetes
-* [thoughtbot/factory_bot_rails](https://github.com/thoughtbot/factory_bot_rails) - Factory Bot ♥ Rails
 * [defunkt/dotjs](https://github.com/defunkt/dotjs) - ~/.js
-* [gazay/gon](https://github.com/gazay/gon) - Your Rails variables in your JS
-* [inspec/inspec](https://github.com/inspec/inspec) - InSpec: Auditing and Testing Framework
+* [thoughtbot/factory_bot_rails](https://github.com/thoughtbot/factory_bot_rails) - Factory Bot ♥ Rails
 * [igrigorik/gharchive.org](https://github.com/igrigorik/gharchive.org) - GH Archive is a project to record the public GitHub timeline, archive it, and make it easily accessible for further analysis.
+* [inspec/inspec](https://github.com/inspec/inspec) - InSpec: Auditing and Testing Framework
+* [gazay/gon](https://github.com/gazay/gon) - Your Rails variables in your JS
 * [nathanvda/cocoon](https://github.com/nathanvda/cocoon) - Dynamic nested forms using jQuery made easy; works with formtastic, simple_form or default forms
 * [zombocom/derailed_benchmarks](https://github.com/zombocom/derailed_benchmarks) - Go faster, off the Rails - Benchmarks for your whole Rails app
-* [eddiezane/lunchy](https://github.com/eddiezane/lunchy) - A friendly wrapper for launchctl
 * [w181496/Web-CTF-Cheatsheet](https://github.com/w181496/Web-CTF-Cheatsheet) - Web CTF CheatSheet 🐈
+* [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) - Read-only mirror of https://gitlab.com/onetimesecret/onetimesecret (development, issues and merge requests are there). Keep passwords and other sensitive information out of your chat logs and inboxes.
+* [eddiezane/lunchy](https://github.com/eddiezane/lunchy) - A friendly wrapper for launchctl
 * [JXA-Cookbook/JXA-Cookbook](https://github.com/JXA-Cookbook/JXA-Cookbook) - Cookbook for JavaScript for Automation in Mac OS X Yosemite
-* [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) - Keep passwords and other sensitive information out of your chat logs and inboxes.
 * [d12frosted/homebrew-emacs-plus](https://github.com/d12frosted/homebrew-emacs-plus) - Emacs Plus formulae for the Homebrew package manager
-* [nomad-cli/houston](https://github.com/nomad-cli/houston) - Apple Push Notifications; No Dirigible Required *(archived)*
 * [CanineHQ/canine](https://github.com/CanineHQ/canine) - A developer friendly PaaS for your Kubernetes
+* [nomad-cli/houston](https://github.com/nomad-cli/houston) - Apple Push Notifications; No Dirigible Required *(archived)*
 * [curtis0x/fake-s3](https://github.com/curtis0x/fake-s3) - A lightweight server clone of Amazon S3 that simulates most of the commands supported by S3 with minimal dependencies *(archived)*
+* [digininja/CeWL](https://github.com/digininja/CeWL) - CeWL is a Custom Word List Generator
 * [rubysherpas/paranoia](https://github.com/rubysherpas/paranoia) - acts_as_paranoid for Rails 5, 6 and 7
 * [zmoazeni/csscss](https://github.com/zmoazeni/csscss) - A CSS redundancy analyzer that analyzes redundancy. *(archived)*
-* [roo-rb/roo](https://github.com/roo-rb/roo) - Roo provides an interface to spreadsheets of several sorts.
 * [shivammathur/homebrew-php](https://github.com/shivammathur/homebrew-php) - Homebrew tap for PHP 5.6 to 8.7. PHP 8.6 and 8.7 are built nightly :beer:
-* [digininja/CeWL](https://github.com/digininja/CeWL) - CeWL is a Custom Word List Generator
+* [roo-rb/roo](https://github.com/roo-rb/roo) - Roo provides an interface to spreadsheets of several sorts.
 * [minimagick/minimagick](https://github.com/minimagick/minimagick) - mini replacement for RMagick
 * [dotless-de/vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) - A Vagrant plugin to keep your VirtualBox Guest Additions up to date *(archived)*
 * [sensu/sensu](https://github.com/sensu/sensu) - Monitoring for today's infrastructure. *(archived)*
 * [zombocom/wicked](https://github.com/zombocom/wicked) - Use wicked to turn your controller into a wizard
 * [rails/spring](https://github.com/rails/spring) - Rails application preloader
 * [activeadmin/inherited_resources](https://github.com/activeadmin/inherited_resources)
-* [splitrb/split](https://github.com/splitrb/split) - :chart_with_upwards_trend: The Rack Based A/B testing framework
 * [excid3/noticed](https://github.com/excid3/noticed) - Notifications for Ruby on Rails applications
+* [splitrb/split](https://github.com/splitrb/split) - :chart_with_upwards_trend: The Rack Based A/B testing framework
 * [play/play](https://github.com/play/play) - play ► — your company's dj *(archived)*
 * [buo/homebrew-cask-upgrade](https://github.com/buo/homebrew-cask-upgrade) - A command line tool for upgrading every outdated app installed by Homebrew Cask
 * [influitive/apartment](https://github.com/influitive/apartment) - Database multi-tenancy for Rack (and Rails) applications
 * [prontolabs/pronto](https://github.com/prontolabs/pronto) - Quick automated code review of your changes
 * [objc-zen/objc-zen-book](https://github.com/objc-zen/objc-zen-book) - Zen and the Art of the Objective-C Craftsmanship
+* [loomio/loomio](https://github.com/loomio/loomio) - Loomio is a collaborative decision-making tool
 * [Netflix-Skunkworks/Scumblr](https://github.com/Netflix-Skunkworks/Scumblr) - Web framework that allows performing periodic syncs of data sources and performing analysis on the identified results
 * [X140Yu/Developing_iOS_8_Apps_With_Swift](https://github.com/X140Yu/Developing_iOS_8_Apps_With_Swift) - Stanford 公开课，Developing iOS 8 Apps with Swift 字幕翻译
 * [randym/axlsx](https://github.com/randym/axlsx) - xlsx generation with charts, images, automated column width, customizable styles and full schema validation. Axlsx excels at helping you generate beautiful Office Open XML Spreadsheet documents without having to understand the entire ECMA specification. Check out the README for some examples of how easy it is. Best of all, you can validate your xlsx file before serialization so you know for sure that anything generated is going to load on your client's machine.
-* [loomio/loomio](https://github.com/loomio/loomio) - Loomio is a collaborative decision-making tool
 * [nomad-cli/cupertino](https://github.com/nomad-cli/cupertino) - CLI for the Apple Dev Center *(archived)*
 * [pluralsight/git-internals-pdf](https://github.com/pluralsight/git-internals-pdf) - PDF on Git Internals *(archived)*
 * [xcpretty/xcode-install](https://github.com/xcpretty/xcode-install) - 🔽 Install and update your Xcodes
@@ -1370,15 +1371,16 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [piotrmurach/tty](https://github.com/piotrmurach/tty) - Toolkit for developing sleek command line apps.
 * [lisamelton/video_transcoding](https://github.com/lisamelton/video_transcoding) - Tools to transcode, inspect and convert videos.
 * [mizzy/serverspec](https://github.com/mizzy/serverspec) - RSpec tests for your servers configured by CFEngine, Puppet, Chef, Ansible, Itamae or anything else even by hand
+* [rails/solid_queue](https://github.com/rails/solid_queue) - Database-backed Active Job backend
 * [wardencommunity/warden](https://github.com/wardencommunity/warden) - General Rack Authentication Framework
 * [lg/murder](https://github.com/lg/murder) - Large scale server deploys using BitTorrent and the BitTornado library (NOTE: project no longer maintained) *(archived)*
-* [rails/solid_queue](https://github.com/rails/solid_queue) - Database-backed Active Job backend
 * [lucasgomide/videos-pt.br-tecnologia](https://github.com/lucasgomide/videos-pt.br-tecnologia) - Repositório de canais no Youtube BR sobre desenvolvimento
 * [trailblazer/reform](https://github.com/trailblazer/reform) - Form objects decoupled from models.
 * [teampoltergeist/poltergeist](https://github.com/teampoltergeist/poltergeist) - A PhantomJS driver for Capybara *(archived)*
+* [otwcode/otwarchive](https://github.com/otwcode/otwarchive) - The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project
+* [helpyio/helpy](https://github.com/helpyio/helpy) - Helpy is a modern, open source helpdesk customer support application. Features include knowledgebase, community discussions and support tickets integrated with email.
 * [lukes/ISO-3166-Countries-with-Regional-Codes](https://github.com/lukes/ISO-3166-Countries-with-Regional-Codes) - ISO 3166-1 country lists merged with their UN Geoscheme regional codes in ready-to-use JSON, XML, CSV data sets
 * [TrashUwU/PokeAssistant](https://github.com/TrashUwU/PokeAssistant) - Amazing Free Pokétwo Assistant that identifies Pokémons from Pokétwo spawns, pings a role if a legendary spawns and pins them, pings you if your Shiny Hunt Pokémon spawns and other features like Quest Ping! Every features are automated. *(archived)*
-* [helpyio/helpy](https://github.com/helpyio/helpy) - Helpy is a modern, open source helpdesk customer support application. Features include knowledgebase, community discussions and support tickets integrated with email.
 * [technicalpickles/homesick](https://github.com/technicalpickles/homesick) - Your home directory is your castle. Don't leave your dotfiles behind.
 * [sharetribe/sharetribe](https://github.com/sharetribe/sharetribe) - Sharetribe Go is Sharetribe's old source-available marketplace software, which was also available as a hosted SaaS product. Sharetribe Go is no longer actively maintained.
 * [gravityblast/web-app-theme](https://github.com/gravityblast/web-app-theme) - A simple theme for web apps
@@ -1390,33 +1392,33 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [david942j/one_gadget](https://github.com/david942j/one_gadget) - The best tool for finding one gadget RCE in libc.so.6
 * [gjtorikian/html-pipeline](https://github.com/gjtorikian/html-pipeline) - HTML processing filters and utilities
 * [locomotivecms/engine](https://github.com/locomotivecms/engine) - A platform to create, publish and edit sites
-* [otwcode/otwarchive](https://github.com/otwcode/otwarchive) - The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project
 * [JSONAPI-Resources/jsonapi-resources](https://github.com/JSONAPI-Resources/jsonapi-resources) - A resource-focused Rails library for developing JSON:API compliant servers.
 * [apple/homebrew-apple](https://github.com/apple/homebrew-apple)
-* [pay-rails/pay](https://github.com/pay-rails/pay) - Payments for Ruby on Rails apps
-* [orbitalindex/awesome-space](https://github.com/orbitalindex/awesome-space) - 🛰️🚀A list of awesome space-related packages and resources maintained by The Orbital Index
-* [wvanbergen/request-log-analyzer](https://github.com/wvanbergen/request-log-analyzer) - Create reports based on your log files. Supports Rails, Apache, MySQL, Delayed::Job, and other formats. *(archived)*
 * [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) - A self-hosted digital asset manager for 3d print files.
+* [orbitalindex/awesome-space](https://github.com/orbitalindex/awesome-space) - 🛰️🚀A list of awesome space-related packages and resources maintained by The Orbital Index
+* [pay-rails/pay](https://github.com/pay-rails/pay) - Payments for Ruby on Rails apps
+* [wvanbergen/request-log-analyzer](https://github.com/wvanbergen/request-log-analyzer) - Create reports based on your log files. Supports Rails, Apache, MySQL, Delayed::Job, and other formats. *(archived)*
 * [galetahub/ckeditor](https://github.com/galetahub/ckeditor) - Ckeditor 4.x integration gem for rails
+* [NatLabRockies/api-umbrella](https://github.com/NatLabRockies/api-umbrella) - Open source API management platform
 * [Linuxbrew/legacy-linuxbrew](https://github.com/Linuxbrew/legacy-linuxbrew) - :skull: This repository is defunct, because it has been split into https://github.com/Linuxbrew/brew and https://github.com/Linuxbrew/homebrew-core *(archived)*
 * [LionSec/xerosploit](https://github.com/LionSec/xerosploit) - Efficient and advanced man in the middle framework
-* [NatLabRockies/api-umbrella](https://github.com/NatLabRockies/api-umbrella) - Open source API management platform
 * [rswag/rswag](https://github.com/rswag/rswag) - Seamlessly adds a Swagger to Rails-based API's
-* [thoughtbot/shoulda](https://github.com/thoughtbot/shoulda) - Makes tests easy on the fingers and the eyes
 * [rpush/rpush](https://github.com/rpush/rpush) - The push notification service for Ruby.
+* [thoughtbot/shoulda](https://github.com/thoughtbot/shoulda) - Makes tests easy on the fingers and the eyes
 * [logstash-plugins/logstash-patterns-core](https://github.com/logstash-plugins/logstash-patterns-core)
+* [greasyfork-org/greasyfork](https://github.com/greasyfork-org/greasyfork) - An online repository of user scripts.
 * [tobi/delayed_job](https://github.com/tobi/delayed_job) - Database backed asynchronous priority queue -- Extracted from Shopify
 * [adamcooke/staytus](https://github.com/adamcooke/staytus) - 💡 An open source solution for publishing the status of your services
-* [motor-admin/motor-admin](https://github.com/motor-admin/motor-admin) - Deploy a no-code admin panel for any application in less than a minute. Search, create, update, and delete data entries, create custom actions, and build reports. *(archived)*
-* [trulia/hologram](https://github.com/trulia/hologram) - A markdown based documentation system for style guides.
-* [globalize/globalize](https://github.com/globalize/globalize) - Rails I18n de-facto standard library for ActiveRecord model/data translation.
-* [greasyfork-org/greasyfork](https://github.com/greasyfork-org/greasyfork) - An online repository of user scripts.
 * [syxanash/awesome-web-desktops](https://github.com/syxanash/awesome-web-desktops) - Websites, web apps, portfolios that look like desktop operating systems
+* [motor-admin/motor-admin](https://github.com/motor-admin/motor-admin) - Deploy a no-code admin panel for any application in less than a minute. Search, create, update, and delete data entries, create custom actions, and build reports. *(archived)*
+* [globalize/globalize](https://github.com/globalize/globalize) - Rails I18n de-facto standard library for ActiveRecord model/data translation.
+* [trulia/hologram](https://github.com/trulia/hologram) - A markdown based documentation system for style guides.
+* [Homebrew/formulae.brew.sh](https://github.com/Homebrew/formulae.brew.sh) - 🏎 An online formulae browser for Homebrew
 * [stephencelis/ghi](https://github.com/stephencelis/ghi) - GitHub Issues on the command line. Use your $EDITOR, not your browser. *(archived)*
 * [plamoni/SiriProxy](https://github.com/plamoni/SiriProxy) - A (tampering) proxy server for Apple's Siri *(archived)*
 * [hanakai-rb/rom](https://github.com/hanakai-rb/rom) - Data mapping and persistence toolkit for Ruby
-* [feedjira/feedjira](https://github.com/feedjira/feedjira) - A feed parsing library
 * [codekitchen/dinghy](https://github.com/codekitchen/dinghy) - faster, friendlier Docker on OS X. Deprecated. *(archived)*
+* [feedjira/feedjira](https://github.com/feedjira/feedjira) - A feed parsing library
 * [pluosi/app-host](https://github.com/pluosi/app-host) - 应用内网发布 | iOS OTA (Over-the-Air) | APP publish website like fir.im | 适用于企业 iOS & Android 内网发布测试使用，方便管理和分发 APP 包
 * [ankane/dexter](https://github.com/ankane/dexter) - The automatic indexer for Postgres
 * [CombineCommunity/rxswift-to-combine-cheatsheet](https://github.com/CombineCommunity/rxswift-to-combine-cheatsheet) - RxSwift to Apple’s Combine Cheat Sheet
@@ -1429,6 +1431,7 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [nsarno/knock](https://github.com/nsarno/knock) - Seamless JWT authentication for Rails API *(archived)*
 * [dblock/fui](https://github.com/dblock/fui) - Find unused Objective-C imports.
 * [mojombo/grit](https://github.com/mojombo/grit) - **Grit is no longer maintained. Check out libgit2/rugged.** Grit gives you object oriented read/write access to Git repositories via Ruby.
+* [github/government.github.com](https://github.com/github/government.github.com) - Gather, curate, and feature stories of public servants and civic hackers using GitHub as part of their open government innovations
 * [ruboto/ruboto](https://github.com/ruboto/ruboto) - A platform for developing apps using JRuby on Android.
 * [attr-encrypted/attr_encrypted](https://github.com/attr-encrypted/attr_encrypted) - Generates attr_accessors that encrypt and decrypt attributes
 * [junegunn/redis-stat](https://github.com/junegunn/redis-stat) - (UNMAINTAINED) A real-time Redis monitoring tool
@@ -1438,39 +1441,39 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [ryanb/nifty-generators](https://github.com/ryanb/nifty-generators) - A collection of useful Rails generator scripts. *(archived)*
 * [illacceptanything/illacceptanything](https://github.com/illacceptanything/illacceptanything) - The project where literally anything* goes.
 * [guard/listen](https://github.com/guard/listen) - The Listen gem listens to file modifications and notifies you about the changes.
-* [thoughtbot/capybara-webkit](https://github.com/thoughtbot/capybara-webkit) - A Capybara driver for headless WebKit to test JavaScript web apps *(archived)*
 * [thoughtbot/gitsh](https://github.com/thoughtbot/gitsh) - An interactive shell for git
 * [Shopify/shopify_app](https://github.com/Shopify/shopify_app) - A Rails Engine for building Shopify Apps
+* [thoughtbot/capybara-webkit](https://github.com/thoughtbot/capybara-webkit) - A Capybara driver for headless WebKit to test JavaScript web apps *(archived)*
 * [openjournals/joss](https://github.com/openjournals/joss) - The Journal of Open Source Software
-* [yob/pdf-reader](https://github.com/yob/pdf-reader) - The PDF::Reader library implements a PDF parser conforming as much as possible to the PDF specification from Adobe.
 * [Shopify/packwerk](https://github.com/Shopify/packwerk) - Good things come in small packages.
-* [will/slacktyping](https://github.com/will/slacktyping) - i'm typing when you're typing
+* [yob/pdf-reader](https://github.com/yob/pdf-reader) - The PDF::Reader library implements a PDF parser conforming as much as possible to the PDF specification from Adobe.
 * [charkost/prosopite](https://github.com/charkost/prosopite) - Rails N+1 queries auto-detection with zero false positives / false negatives
+* [will/slacktyping](https://github.com/will/slacktyping) - i'm typing when you're typing
 * [RoseSecurity/Red-Teaming-TTPs](https://github.com/RoseSecurity/Red-Teaming-TTPs) - Useful Techniques, Tactics, and Procedures for red teamers and defenders, alike!
-* [gocardless/statesman](https://github.com/gocardless/statesman) - A statesmanlike state machine library.
 * [maid/maid](https://github.com/maid/maid) - Be lazy. Let Maid clean up after you, based on rules you define. Think of it as "Hazel for hackers".
+* [gocardless/statesman](https://github.com/gocardless/statesman) - A statesmanlike state machine library.
 * [RubyMoney/money-rails](https://github.com/RubyMoney/money-rails) - Integration of RubyMoney - Money with Rails
 * [AssetSync/asset_sync](https://github.com/AssetSync/asset_sync) - Synchronises Assets between Rails and S3
 * [github/github-services](https://github.com/github/github-services) - Legacy GitHub Services Integration *(archived)*
 * [etsy/deployinator](https://github.com/etsy/deployinator) - Deployinate! *(archived)*
 * [soundcloud/lhm](https://github.com/soundcloud/lhm) - Online MySQL schema migrations *(archived)*
-* [redbooth/teambox](https://github.com/redbooth/teambox) - This is the legacy version of Teambox - the award-winning collaboration solution, inspired by Basecamp, Yammer and Twitter. *(archived)*
-* [trailblazer/roar](https://github.com/trailblazer/roar) - Parse and render REST API documents using representers.
 * [github/india](https://github.com/github/india) - GitHub resources and information for the developer community in India
+* [trailblazer/roar](https://github.com/trailblazer/roar) - Parse and render REST API documents using representers.
+* [redbooth/teambox](https://github.com/redbooth/teambox) - This is the legacy version of Teambox - the award-winning collaboration solution, inspired by Basecamp, Yammer and Twitter. *(archived)*
 * [raganwald-deprecated/homoiconic](https://github.com/raganwald-deprecated/homoiconic) - An experiment in publishing code and words about code on a small scale.
-* [sinclairtarget/um](https://github.com/sinclairtarget/um) - Create and maintain your own man pages so you can remember how to do stuff
 * [enjoiz/XXEinjector](https://github.com/enjoiz/XXEinjector) - Tool for automatic exploitation of XXE vulnerability using direct and different out of band methods.
+* [sinclairtarget/um](https://github.com/sinclairtarget/um) - Create and maintain your own man pages so you can remember how to do stuff
 * [snibox/snibox](https://github.com/snibox/snibox) - Self-hosted snippet manager
 * [strongself/Generamba](https://github.com/strongself/Generamba) - This codegenerator is too brilliant to be real!
 * [AdoptOpenJDK/homebrew-openjdk](https://github.com/AdoptOpenJDK/homebrew-openjdk) - AdoptOpenJDK HomeBrew Tap *(archived)*
-* [hashrocket/decent_exposure](https://github.com/hashrocket/decent_exposure) - A helper for creating declarative interfaces in controllers
 * [ruby-git/ruby-git](https://github.com/ruby-git/ruby-git) - Ruby/Git is a Ruby library that can be used to create, read and manipulate Git repositories by wrapping system calls to the git binary.
+* [hashrocket/decent_exposure](https://github.com/hashrocket/decent_exposure) - A helper for creating declarative interfaces in controllers
 * [jeremycole/innodb_ruby](https://github.com/jeremycole/innodb_ruby) - A parser for InnoDB file formats, in Ruby
 * [calabash/calabash-ios](https://github.com/calabash/calabash-ios) - Calabash for iOS
 * [ryanb/nested_form](https://github.com/ryanb/nested_form) - Rails plugin to conveniently handle multiple models in a single form. *(archived)*
-* [basecamp/marginalia](https://github.com/basecamp/marginalia) - Attach comments to ActiveRecord's SQL queries
-* [railwaycat/homebrew-emacsmacport](https://github.com/railwaycat/homebrew-emacsmacport) - Emacs mac port formulae for the Homebrew package manager
 * [philhagen/sof-elk](https://github.com/philhagen/sof-elk) - Configuration files for the SOF-ELK VM
+* [railwaycat/homebrew-emacsmacport](https://github.com/railwaycat/homebrew-emacsmacport) - Emacs mac port formulae for the Homebrew package manager
+* [basecamp/marginalia](https://github.com/basecamp/marginalia) - Attach comments to ActiveRecord's SQL queries
 * [newrelic/centurion](https://github.com/newrelic/centurion) - A mass deployment tool for Docker fleets *(archived)*
 * [alan-ai/alan-sdk-flutter](https://github.com/alan-ai/alan-sdk-flutter) - The Self-Coding System for Your App — Alan AI SDK for Flutter
 * [resque/resque-scheduler](https://github.com/resque/resque-scheduler) - A light-weight job scheduling system built on top of Resque
@@ -1479,8 +1482,8 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [jekyll/jekyll-seo-tag](https://github.com/jekyll/jekyll-seo-tag) - A Jekyll plugin to add metadata tags for search engines and social networks to better index and display your site's content.
 * [heartcombo/has_scope](https://github.com/heartcombo/has_scope) - Map incoming controller parameters to named scopes in your resources
 * [ErwinM/acts_as_tenant](https://github.com/ErwinM/acts_as_tenant) - Easy multi-tenancy for Rails in a shared database setup.
-* [iridakos/duckrails](https://github.com/iridakos/duckrails) - Development tool to mock API endpoints quickly and easily - NOT MAINTAINED *(archived)*
 * [devopsgroup-io/vagrant-digitalocean](https://github.com/devopsgroup-io/vagrant-digitalocean) - :droplet: A Vagrant provider plugin that manages DigitalOcean droplets.
+* [iridakos/duckrails](https://github.com/iridakos/duckrails) - Development tool to mock API endpoints quickly and easily - NOT MAINTAINED *(archived)*
 * [railsware/js-routes](https://github.com/railsware/js-routes) - Brings Rails named routes to javascript
 * [cldwalker/hirb](https://github.com/cldwalker/hirb) - A mini view framework for console/irb that's easy to use, even while under its influence. Console goodies include a no-wrap table, auto-pager, tree and menu.
 * [igrigorik/em-websocket](https://github.com/igrigorik/em-websocket) - EventMachine based WebSocket server
@@ -1493,12 +1496,12 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver) - CH340G CH34G CH34X Mac OS X driver
 * [contribsys/einhorn](https://github.com/contribsys/einhorn) - Einhorn: the language-independent shared socket manager
 * [dennisreimann/ioctocat](https://github.com/dennisreimann/ioctocat) - iOctocat v1 - GitHub for iOS (works on the iPhone, iPad, and iPod Touch) *(archived)*
-* [mailboxer/mailboxer](https://github.com/mailboxer/mailboxer) - A Rails gem to send messages inside a web application
 * [zed-0xff/zsteg](https://github.com/zed-0xff/zsteg) - detect stegano-hidden data in PNG & BMP
-* [mlandauer/cuttlefish](https://github.com/mlandauer/cuttlefish) - Transactional email server with a lovely web interface
+* [mailboxer/mailboxer](https://github.com/mailboxer/mailboxer) - A Rails gem to send messages inside a web application
 * [geokit/geokit](https://github.com/geokit/geokit) - Official Geokit Gem. Geokit gem provides geocoding and distance/heading calculations. Pair with the geokit-rails plugin for full-fledged location-based app functionality.
-* [guipdutra/awesome-geek-podcasts](https://github.com/guipdutra/awesome-geek-podcasts) - A curated list of podcasts we like to listen to.
+* [mlandauer/cuttlefish](https://github.com/mlandauer/cuttlefish) - Transactional email server with a lovely web interface
 * [tenex/rails-assets](https://github.com/tenex/rails-assets) - The solution to assets management in Rails
+* [guipdutra/awesome-geek-podcasts](https://github.com/guipdutra/awesome-geek-podcasts) - A curated list of podcasts we like to listen to.
 * [adzap/validates_timeliness](https://github.com/adzap/validates_timeliness) - Date and time validation plugin for ActiveModel and Rails. Supports multiple ORMs and allows custom date/time formats.
 * [stripe-archive/mosql](https://github.com/stripe-archive/mosql) - MongoDB → PostgreSQL streaming replication *(archived)*
 * [shoes/shoes4](https://github.com/shoes/shoes4) - Shoes 4 : the next version of Shoes
@@ -1506,16 +1509,16 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [codebrew/backbone-rails](https://github.com/codebrew/backbone-rails) - Easily use backbone.js with rails 3.1
 * [SlatherOrg/slather](https://github.com/SlatherOrg/slather) - Generate test coverage reports for Xcode projects & hook it into CI.
 * [liftoffcli/liftoff](https://github.com/liftoffcli/liftoff) - CLI for creating and configuring new Xcode projects *(archived)*
-* [rails/tailwindcss-rails](https://github.com/rails/tailwindcss-rails)
-* [elastic/ansible-elasticsearch](https://github.com/elastic/ansible-elasticsearch) - Ansible playbook for Elasticsearch *(archived)*
 * [geokit/geokit-rails](https://github.com/geokit/geokit-rails) - Official Geokit plugin for Rails/ActiveRecord. Provides location-based goodness for your Rails app. Requires the Geokit gem.
+* [elastic/ansible-elasticsearch](https://github.com/elastic/ansible-elasticsearch) - Ansible playbook for Elasticsearch *(archived)*
+* [rails/tailwindcss-rails](https://github.com/rails/tailwindcss-rails)
 * [vdaubry/github-awards](https://github.com/vdaubry/github-awards) - Discover your ranking on github :
-* [piotrmurach/tty-prompt](https://github.com/piotrmurach/tty-prompt) - A beautiful and powerful interactive command line prompt
 * [ffaker/ffaker](https://github.com/ffaker/ffaker) - Faker refactored.
+* [piotrmurach/tty-prompt](https://github.com/piotrmurach/tty-prompt) - A beautiful and powerful interactive command line prompt
 * [boxen/boxen](https://github.com/boxen/boxen) - Manage Mac development boxes with love (and Puppet). *(archived)*
 * [technoweenie/restful-authentication](https://github.com/technoweenie/restful-authentication) - inactive project *(archived)*
-* [steelThread/redmon](https://github.com/steelThread/redmon) - A web interface for managing redis: cli, admin, and live monitoring
 * [ilyakatz/data-migrate](https://github.com/ilyakatz/data-migrate) - Migrate and update data alongside your database structure.
+* [steelThread/redmon](https://github.com/steelThread/redmon) - A web interface for managing redis: cli, admin, and live monitoring
 * [RailsEventStore/rails_event_store](https://github.com/RailsEventStore/rails_event_store) - A Ruby implementation of an Event Store based on Active Record
 * [haileys/rustboot](https://github.com/haileys/rustboot) - A tiny 32 bit kernel written in Rust
 * [orta/cocoapods-keys](https://github.com/orta/cocoapods-keys) - A key value store for storing per-developer environment and application keys
@@ -1524,13 +1527,13 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [tute/merit](https://github.com/tute/merit) - Reputation engine for Rails apps
 * [ryanto/acts_as_votable](https://github.com/ryanto/acts_as_votable) - Votable ActiveRecord for Rails
 * [indirect/rails-footnotes](https://github.com/indirect/rails-footnotes) - Every Rails page has footnotes that gives information about your application and links back to your editor
-* [samg/timetrap](https://github.com/samg/timetrap) - Simple command line timetracker
-* [ActsAsParanoid/acts_as_paranoid](https://github.com/ActsAsParanoid/acts_as_paranoid) - ActiveRecord plugin allowing you to hide and restore records without actually deleting them.
 * [usbarmory/usbarmory](https://github.com/usbarmory/usbarmory) - USB armory - The open source compact secure computer
+* [samg/timetrap](https://github.com/samg/timetrap) - Simple command line timetracker
+* [urbanadventurer/username-anarchy](https://github.com/urbanadventurer/username-anarchy) - Username tools for penetration testing
+* [ActsAsParanoid/acts_as_paranoid](https://github.com/ActsAsParanoid/acts_as_paranoid) - ActiveRecord plugin allowing you to hide and restore records without actually deleting them.
 * [steveklabnik/request_store](https://github.com/steveklabnik/request_store) - Per-request global storage for Rack.
 * [cloudhead/toto](https://github.com/cloudhead/toto) - the 10 second blog-engine for hackers
 * [Shopify/shipit-engine](https://github.com/Shopify/shipit-engine) - Deployment coordination
-* [urbanadventurer/username-anarchy](https://github.com/urbanadventurer/username-anarchy) - Username tools for penetration testing
 * [senchalabs/jsduck](https://github.com/senchalabs/jsduck) - Simple JavaScript Duckumentation generator.
 * [defunkt/unicorn](https://github.com/defunkt/unicorn) - Unofficial Unicorn Mirror.
 * [technicalpickles/jeweler](https://github.com/technicalpickles/jeweler) - Opinionated tool for creating and managing Rubygem projects
@@ -1538,71 +1541,71 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [devopsgroup-io/vagrant-hostmanager](https://github.com/devopsgroup-io/vagrant-hostmanager) - :pencil: A Vagrant plugin that manages hosts files within a multi-machine environment.
 * [oldmoe/litestack](https://github.com/oldmoe/litestack)
 * [rubber/rubber](https://github.com/rubber/rubber) - A capistrano/rails plugin that makes it easy to deploy/manage/scale to various service providers, including EC2, DigitalOcean, vSphere, and bare metal servers.
-* [gottfrois/dashing-rails](https://github.com/gottfrois/dashing-rails) - The exceptionally handsome dashboard framework for Rails.
-* [rharriso/bower-rails](https://github.com/rharriso/bower-rails) - Bundler-like DSL + rake tasks for Bower on Rails
 * [gitlabhq/gitlab-ci](https://github.com/gitlabhq/gitlab-ci) - DEPRECATED - Please use the GitLab.com issue tracker *(archived)*
-* [Shopify/graphql-batch](https://github.com/Shopify/graphql-batch) - A query batching executor for the graphql gem
+* [rharriso/bower-rails](https://github.com/rharriso/bower-rails) - Bundler-like DSL + rake tasks for Bower on Rails
+* [gottfrois/dashing-rails](https://github.com/gottfrois/dashing-rails) - The exceptionally handsome dashboard framework for Rails.
+* [hack-different/apple-knowledge](https://github.com/hack-different/apple-knowledge) - A collection of reverse engineered Apple things, as well as a machine-readable database of Apple hardware
 * [noidontdig/gitdown](https://github.com/noidontdig/gitdown) - Don't commit when you're drunk
+* [Shopify/graphql-batch](https://github.com/Shopify/graphql-batch) - A query batching executor for the graphql gem
 * [zendesk/samson](https://github.com/zendesk/samson) - Web interface for deployments, with plugin architecture and kubernetes support *(archived)*
 * [maccman/monocle](https://github.com/maccman/monocle) - Link and news sharing
 * [bobthecow/genghis](https://github.com/bobthecow/genghis) - The single-file MongoDB admin app *(archived)*
 * [ankane/pretender](https://github.com/ankane/pretender) - Log in as another user in Rails
 * [fastlane/examples](https://github.com/fastlane/examples) - 📝 A collection of example fastlane setups
 * [Shopify/krane](https://github.com/Shopify/krane) - A command-line tool that helps you ship changes to a Kubernetes namespace and understand the result
-* [hack-different/apple-knowledge](https://github.com/hack-different/apple-knowledge) - A collection of reverse engineered Apple things, as well as a machine-readable database of Apple hardware
 * [RailsApps/rails_apps_composer](https://github.com/RailsApps/rails_apps_composer) - A gem with recipes to create Rails application templates for Rails starter apps.
-* [rroblak/seed_dump](https://github.com/rroblak/seed_dump) - Rails task to dump your data to db/seeds.rb
 * [kmuto/review](https://github.com/kmuto/review) - Re:VIEW is flexible document format/conversion system
+* [rroblak/seed_dump](https://github.com/rroblak/seed_dump) - Rails task to dump your data to db/seeds.rb
 * [rails/activeresource](https://github.com/rails/activeresource) - Connects business objects and REST web services
 * [jewel/clearskies](https://github.com/jewel/clearskies) - Open source btsync clone
-* [evrone/quiet_assets](https://github.com/evrone/quiet_assets) - DEPRECATED: As of sprockets-rails version 3.1.0, used in current versions of rails, this gem is deprecated *(archived)*
 * [rtomayko/ronn](https://github.com/rtomayko/ronn) - the opposite of roff
+* [evrone/quiet_assets](https://github.com/evrone/quiet_assets) - DEPRECATED: As of sprockets-rails version 3.1.0, used in current versions of rails, this gem is deprecated *(archived)*
 * [grobie/soundcloud2000](https://github.com/grobie/soundcloud2000) - A terminal client for https://soundcloud.com *(archived)*
 * [tybenz/vimdeck](https://github.com/tybenz/vimdeck) - VIM as a presentation tool
-* [rails/kredis](https://github.com/rails/kredis) - Higher-level data structures built on Redis
 * [rubycdp/cuprite](https://github.com/rubycdp/cuprite) - Headless Chrome/Chromium driver for Capybara
+* [rails/kredis](https://github.com/rails/kredis) - Higher-level data structures built on Redis
 * [sous-chefs/docker](https://github.com/sous-chefs/docker) - Development repository for the docker cookbook
 * [cypriss/mutations](https://github.com/cypriss/mutations) - Compose your business logic into commands that sanitize and validate input.
 * [binarylogic/settingslogic](https://github.com/binarylogic/settingslogic) - A simple and straightforward settings solution that uses an ERB enabled YAML file and a singleton design pattern.
+* [ossf/best-practices-badge](https://github.com/ossf/best-practices-badge) - 🏆Open Source Security Foundation (OpenSSF) Best Practices Badge (formerly Core Infrastructure Initiative (CII) Best Practices Badge)
 * [TideSec/Mars](https://github.com/TideSec/Mars) - Mars(战神)——资产发现、子域名枚举、C段扫描、资产变更监测、端口变更监测、域名解析变更监测、Awvs扫描、POC检测、web指纹探测、端口指纹探测、CDN探测、操作系统指纹探测、泛解析探测、WAF探测、敏感信息检测等等
-* [chrismccord/render_sync](https://github.com/chrismccord/render_sync) - Real-time Rails Partials
 * [sporkrb/spork](https://github.com/sporkrb/spork) - A DRb server for testing frameworks (RSpec / Cucumber currently) that forks before each run to ensure a clean testing state.
 * [binarylogic/searchlogic](https://github.com/binarylogic/searchlogic) - Searchlogic provides object based searching, common named scopes, and other useful tools.
+* [chrismccord/render_sync](https://github.com/chrismccord/render_sync) - Real-time Rails Partials
 * [sdsykes/fastimage](https://github.com/sdsykes/fastimage) - FastImage finds the size or type of an image given its uri by fetching as little as needed
 * [natew/obtvse](https://github.com/natew/obtvse) - Deprecated: See natew/obtvse2
-* [ossf/best-practices-badge](https://github.com/ossf/best-practices-badge) - 🏆Open Source Security Foundation (OpenSSF) Best Practices Badge (formerly Core Infrastructure Initiative (CII) Best Practices Badge)
 * [OpnTec/bodyapps-web](https://github.com/OpnTec/bodyapps-web) - Web service and web application components of #bodyapps project
+* [sudara/awesome-juce](https://github.com/sudara/awesome-juce) - A curated list of JUCE modules, templates, plugins, oh my!
 * [prat0318/json_resume](https://github.com/prat0318/json_resume) - Generates pretty HTML, LaTeX, markdown, with biodata feeded as input in JSON
 * [eliotsykes/rails-security-checklist](https://github.com/eliotsykes/rails-security-checklist) - :key: Community-driven Rails Security Checklist (see our GitHub Issues for the newest checks that aren't yet in the README)
-* [pry/pry-rails](https://github.com/pry/pry-rails) - Rails >= 3 pry initializer
 * [garybernhardt/selecta](https://github.com/garybernhardt/selecta) - A fuzzy text selector for files and anything else you need to select. Use it from vim, from the command line, or anywhere you can run a shell command.
+* [pry/pry-rails](https://github.com/pry/pry-rails) - Rails >= 3 pry initializer
 * [active-hash/active_hash](https://github.com/active-hash/active_hash) - A readonly ActiveRecord-esque base class that lets you use a hash, a Yaml file or a custom file as the datasource
 * [thoughtbot/griddler](https://github.com/thoughtbot/griddler) - Simplify receiving email in Rails (deprecated) *(archived)*
-* [sudara/awesome-juce](https://github.com/sudara/awesome-juce) - A curated list of JUCE modules, templates, plugins, oh my!
-* [heroku/legacy-cli](https://github.com/heroku/legacy-cli) - Heroku CLI *(archived)*
 * [maccman/abba](https://github.com/maccman/abba) - A/B testing framework
 * [Eric-Guo/wechat](https://github.com/Eric-Guo/wechat) - API, command and message handling for WeChat in Rails
+* [heroku/legacy-cli](https://github.com/heroku/legacy-cli) - Heroku CLI *(archived)*
 * [NationalSecurityAgency/SIMP](https://github.com/NationalSecurityAgency/SIMP) - A system automation and configuration management stack targeted toward operational flexibility and policy compliance. *(archived)*
 * [emberjs/ember-rails](https://github.com/emberjs/ember-rails) - Ember for Rails 3.1+
 * [github/developer.github.com](https://github.com/github/developer.github.com) - GitHub Developer site *(archived)*
 * [bokmann/business_time](https://github.com/bokmann/business_time) - Support for doing time math in business hours and days
-* [desktoppr/wbench](https://github.com/desktoppr/wbench) - It benchmarks websites, YO!
 * [elixir-editors/vim-elixir](https://github.com/elixir-editors/vim-elixir) - Vim configuration files for Elixir
+* [hahwul/MobileHackersWeapons](https://github.com/hahwul/MobileHackersWeapons) - Mobile Hacker's Weapons / A collection of cool tools used by Mobile hackers. Happy hacking , Happy bug-hunting
+* [desktoppr/wbench](https://github.com/desktoppr/wbench) - It benchmarks websites, YO!
 * [guard/guard-rspec](https://github.com/guard/guard-rspec) - Guard::RSpec automatically run your specs (much like autotest)
-* [twitter/activerecord-reputation-system](https://github.com/twitter/activerecord-reputation-system) - An Active Record Reputation System for Rails *(archived)*
-* [basecamp/mail_view](https://github.com/basecamp/mail_view) - Visual email testing *(archived)*
 * [JoshCheek/seeing_is_believing](https://github.com/JoshCheek/seeing_is_believing) - Displays the results of every line of code in your file
 * [leavez/cocoapods-binary](https://github.com/leavez/cocoapods-binary) - integrate pods in form of prebuilt frameworks conveniently, reducing compile time
-* [holman/boom](https://github.com/holman/boom) - Motherfucking TEXT SNIPPETS! On the COMMAND LINE!
+* [basecamp/mail_view](https://github.com/basecamp/mail_view) - Visual email testing *(archived)*
 * [Shopify/job-iteration](https://github.com/Shopify/job-iteration) - Makes your background jobs interruptible and resumable by design.
+* [twitter/activerecord-reputation-system](https://github.com/twitter/activerecord-reputation-system) - An Active Record Reputation System for Rails *(archived)*
 * [chef/omnibus](https://github.com/chef/omnibus) - Easily create full-stack installers for your project across a variety of platforms.
+* [holman/boom](https://github.com/holman/boom) - Motherfucking TEXT SNIPPETS! On the COMMAND LINE!
+* [stelligent/cfn_nag](https://github.com/stelligent/cfn_nag) - Linting tool for CloudFormation templates
 * [matthuhiggins/foreigner](https://github.com/matthuhiggins/foreigner) - Adds foreign key helpers to migrations and correctly dumps foreign keys to schema.rb
 * [devise-two-factor/devise-two-factor](https://github.com/devise-two-factor/devise-two-factor) - Barebones two-factor authentication with Devise
-* [stelligent/cfn_nag](https://github.com/stelligent/cfn_nag) - Linting tool for CloudFormation templates
-* [hahwul/MobileHackersWeapons](https://github.com/hahwul/MobileHackersWeapons) - Mobile Hacker's Weapons / A collection of cool tools used by Mobile hackers. Happy hacking , Happy bug-hunting
 * [supermarin/YosemiteSanFranciscoFont](https://github.com/supermarin/YosemiteSanFranciscoFont) - Replace Helvetica Neue on your 10.10 Yosemite Mac with San Francisco – the Watch font. *(archived)*
-* [JEG2/highline](https://github.com/JEG2/highline) - A higher level command-line oriented interface.
 * [dergachev/screengif](https://github.com/dergachev/screengif) - Create animated gif screencasts.
+* [JEG2/highline](https://github.com/JEG2/highline) - A higher level command-line oriented interface.
 * [square/cane](https://github.com/square/cane) - Code quality threshold checking as part of your build
 * [cloudfoundry-attic/vcap](https://github.com/cloudfoundry-attic/vcap) - Cloud Foundry - the open platform as a service project *(archived)*
 * [ttscoff/doing](https://github.com/ttscoff/doing)
@@ -1613,42 +1616,42 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [asmallteapot/cocoapods-playgrounds](https://github.com/asmallteapot/cocoapods-playgrounds) - :black_joker: Generate Swift Playgrounds for any library. *(archived)*
 * [KrauseFx/FxLifeSheet](https://github.com/KrauseFx/FxLifeSheet) - Tracking the key metrics of my life
 * [jashkenas/ruby-processing](https://github.com/jashkenas/ruby-processing) - Code as Art, Art as Code. Processing and Ruby are meant for each other.
-* [powder-rb/powder](https://github.com/powder-rb/powder) - Makes Pow even easier. I mean really, really, ridiculously easy
 * [rails/globalid](https://github.com/rails/globalid) - Identify app models with a URI
-* [davetron5000/gli](https://github.com/davetron5000/gli) - Make awesome command-line applications the easy way
+* [powder-rb/powder](https://github.com/powder-rb/powder) - Makes Pow even easier. I mean really, really, ridiculously easy
 * [jasonlong/geo_pattern](https://github.com/jasonlong/geo_pattern) - Create beautiful generative geometric background images from a string.
+* [davetron5000/gli](https://github.com/davetron5000/gli) - Make awesome command-line applications the easy way
 * [mynyml/watchr](https://github.com/mynyml/watchr) - Modern continuous testing (flexible alternative to Autotest)
 * [simi/omniauth-facebook](https://github.com/simi/omniauth-facebook) - Facebook OAuth2 Strategy for OmniAuth
-* [rails/strong_parameters](https://github.com/rails/strong_parameters) - Taint and required checking for Action Pack and enforcement in Active Model *(archived)*
-* [rack/rack-contrib](https://github.com/rack/rack-contrib) - Contributed Rack Middleware and Utilities
 * [Shopify/roast](https://github.com/Shopify/roast) - Structured AI workflows made easy
+* [rails/strong_parameters](https://github.com/rails/strong_parameters) - Taint and required checking for Action Pack and enforcement in Active Model *(archived)*
 * [jamonholmgren/ProMotion](https://github.com/jamonholmgren/ProMotion) - ProMotion is a RubyMotion gem that makes iPhone development less like Objective-C and more like Ruby. *(archived)*
+* [rack/rack-contrib](https://github.com/rack/rack-contrib) - Contributed Rack Middleware and Utilities
+* [inertiajs/inertia-rails](https://github.com/inertiajs/inertia-rails) - The Rails adapter for Inertia.js.
 * [markets/invisible_captcha](https://github.com/markets/invisible_captcha) - 🍯 Unobtrusive and flexible spam protection for Rails apps
 * [pawurb/rails-pg-extras](https://github.com/pawurb/rails-pg-extras) - Rails PostgreSQL database performance insights. Locks, index usage, buffer cache hit ratios, vacuum stats and more.
 * [ankane/pgslice](https://github.com/ankane/pgslice) - Postgres partitioning as easy as pie
-* [inertiajs/inertia-rails](https://github.com/inertiajs/inertia-rails) - The Rails adapter for Inertia.js.
+* [mattprusak/autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) - Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
 * [stffn/declarative_authorization](https://github.com/stffn/declarative_authorization) - An unmaintained authorization plugin for Rails. Please fork to support current versions of Rails
 * [mbleigh/seed-fu](https://github.com/mbleigh/seed-fu) - Advanced seed data handling for Rails, combining the best practices of several methods together.
 * [freshshell/fresh](https://github.com/freshshell/fresh) - Keep your dotfiles fresh.
 * [ddollar/heroku-accounts](https://github.com/ddollar/heroku-accounts) - Multiple account management for Heroku
 * [mattes/rotating-proxy](https://github.com/mattes/rotating-proxy) - Rotating TOR proxy with Docker
 * [soulteary/Home-Network-Note](https://github.com/soulteary/Home-Network-Note) - 🚧 持续更新 🚧 记录搭建兼顾学习娱乐的家用网络环境的过程，折腾过的一些软硬件小经验。
-* [brentd/xray-rails](https://github.com/brentd/xray-rails) - ☠️ A development tool that reveals your UI's bones
-* [clacky-ai/openclacky](https://github.com/clacky-ai/openclacky) - The most Token-efficient open-source AI Agent
+* [clacky-ai/openclacky](https://github.com/clacky-ai/openclacky) - The Most Token-Efficient Lightweight AI Agent
 * [messense/homebrew-macos-cross-toolchains](https://github.com/messense/homebrew-macos-cross-toolchains) - macOS cross compiler toolchains
+* [brentd/xray-rails](https://github.com/brentd/xray-rails) - ☠️ A development tool that reveals your UI's bones
 * [icalendar/icalendar](https://github.com/icalendar/icalendar) - icalendar.rb main repository
 * [brandonhilkert/fucking_shell_scripts](https://github.com/brandonhilkert/fucking_shell_scripts) - The easiest, most common sense configuration management tool... because you just use fucking shell scripts.
-* [ankane/ahoy_email](https://github.com/ankane/ahoy_email) - First-party email analytics for Rails
-* [cgriego/active_attr](https://github.com/cgriego/active_attr) - What ActiveModel left out
 * [igorkasyanchuk/active_storage_validations](https://github.com/igorkasyanchuk/active_storage_validations) - Do it like => validates :photos, attached: true, content_type: ['image/png', 'image/jpg', 'image/jpeg'], size: { less_than: 500.kilobytes }, limit: { min: 1, max: 3 }, aspect_ratio: :landscape, dimension: { width: { in: 800..1600 }
 * [kostya/eye](https://github.com/kostya/eye) - Process monitoring tool. Inspired from Bluepill and God.
+* [ankane/ahoy_email](https://github.com/ankane/ahoy_email) - First-party email analytics for Rails
+* [cgriego/active_attr](https://github.com/cgriego/active_attr) - What ActiveModel left out
 * [fgrehm/vagrant-lxc](https://github.com/fgrehm/vagrant-lxc) - LXC provider for Vagrant *(archived)*
 * [ricardochimal/taps](https://github.com/ricardochimal/taps) - simple database import/export app
-* [mattprusak/autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) - Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
-* [aanand/deadweight](https://github.com/aanand/deadweight) - NOT MAINTAINED
 * [BuffaloWill/oxml_xxe](https://github.com/BuffaloWill/oxml_xxe) - A tool for embedding XXE/XML exploits into different filetypes
-* [rubymotion-community/BubbleWrap](https://github.com/rubymotion-community/BubbleWrap) - Cocoa wrappers and helpers for RubyMotion (Ruby for iOS and OS X) - Making Cocoa APIs more Ruby like, one API at a time. Fork away and send your pull requests
+* [aanand/deadweight](https://github.com/aanand/deadweight) - NOT MAINTAINED
 * [roberdam/Xaddress](https://github.com/roberdam/Xaddress) - Xaddress - Give 7 billion people an instant physical address
+* [rubymotion-community/BubbleWrap](https://github.com/rubymotion-community/BubbleWrap) - Cocoa wrappers and helpers for RubyMotion (Ruby for iOS and OS X) - Making Cocoa APIs more Ruby like, one API at a time. Fork away and send your pull requests
 * [inket/update_xcode_plugins](https://github.com/inket/update_xcode_plugins) - No more messing with plugin UUIDs; Plugins on Xcode 8+! *(archived)*
 * [k1LoW/awspec](https://github.com/k1LoW/awspec) - RSpec tests for your AWS resources.
 * [browsermedia/browsercms](https://github.com/browsermedia/browsercms) - BrowserCMS: Humane Content Management for Rails
@@ -1657,33 +1660,34 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [jordansissel/pleaserun](https://github.com/jordansissel/pleaserun) - An attempt to abstract this "init" script madness.
 * [librariesio/libraries.io](https://github.com/librariesio/libraries.io) - :books: The Open Source Discovery Service
 * [petewarden/dstk](https://github.com/petewarden/dstk) - A collection of the best open data sets and open-source tools for data science
+* [david942j/seccomp-tools](https://github.com/david942j/seccomp-tools) - Provide powerful tools for seccomp analysis
 * [andrewculver/koudoku](https://github.com/andrewculver/koudoku) - Robust subscription support for Rails with Stripe.
 * [documentcloud/jammit](https://github.com/documentcloud/jammit) - Industrial Strength Asset Packaging for Rails
-* [CocoaPods/cocoapods-packager](https://github.com/CocoaPods/cocoapods-packager) - CocoaPods plugin which allows you to generate a static library from a podspec.
 * [agiledivider/vagrant-hostsupdater](https://github.com/agiledivider/vagrant-hostsupdater)
+* [CocoaPods/cocoapods-packager](https://github.com/CocoaPods/cocoapods-packager) - CocoaPods plugin which allows you to generate a static library from a podspec.
 * [Telefonica/Eternalblue-Doublepulsar-Metasploit](https://github.com/Telefonica/Eternalblue-Doublepulsar-Metasploit) - Module of Metasploit to exploit the vulnerability Eternalblue-Doublepulsar. *(archived)*
-* [david942j/seccomp-tools](https://github.com/david942j/seccomp-tools) - Provide powerful tools for seccomp analysis
 * [james2m/seedbank](https://github.com/james2m/seedbank) - Seedbank gives your seed data a little structure. Create seeds for each environment, share seeds between environments and specify dependencies to load your seeds in order. All nicely integrated with simple rake tasks.
 * [sprinkle-tool/sprinkle](https://github.com/sprinkle-tool/sprinkle) - Sprinkle is a software provisioning tool you can use to build remote servers with. eg. to install a Rails, or Sinatra stack on a brand new slice directly after its been created
 * [cryptosphere/cryptosphere](https://github.com/cryptosphere/cryptosphere) - Encrypted peer-to-peer web application platform for decentralized, privacy-preserving applications *(archived)*
-* [brooklynDev/airborne](https://github.com/brooklynDev/airborne) - RSpec driven API testing framework
 * [activescaffold/active_scaffold](https://github.com/activescaffold/active_scaffold) - Save time and headaches, and create a more easily maintainable set of pages, with ActiveScaffold. ActiveScaffold handles all your CRUD (create, read, update, delete) user interface needs, leaving you more time to focus on more challenging (and interesting!) problems.
+* [brooklynDev/airborne](https://github.com/brooklynDev/airborne) - RSpec driven API testing framework
 * [bborn/communityengine](https://github.com/bborn/communityengine) - Adds basic social networking capabilities to your existing application, including users, blogs, photos, clippings, favorites, and more. *(archived)*
-* [RailsApps/rails-stripe-membership-saas](https://github.com/RailsApps/rails-stripe-membership-saas) - An example Rails 4.2 app with Stripe and the Payola gem for a membership or subscription site.
 * [defunkt/github-gem](https://github.com/defunkt/github-gem) - `github` command line helper for simplifying your GitHub experience.
+* [RailsApps/rails-stripe-membership-saas](https://github.com/RailsApps/rails-stripe-membership-saas) - An example Rails 4.2 app with Stripe and the Payola gem for a membership or subscription site.
 * [alan-ai/alan-sdk-cordova](https://github.com/alan-ai/alan-sdk-cordova) - The Self-Coding System for Your App — Alan AI SDK for Cordova
-* [Shopify/cli-ui](https://github.com/Shopify/cli-ui) - CLI tooling framework with simple interactive widgets
+* [passbolt/passbolt_docker](https://github.com/passbolt/passbolt_docker) - Get started with Passbolt CE using docker!
 * [tumblr/jetpants](https://github.com/tumblr/jetpants) - MySQL toolkit for managing billions of rows and hundreds of database machines
 * [palkan/isolator](https://github.com/palkan/isolator) - Detect non-atomic interactions within DB transactions
+* [Shopify/cli-ui](https://github.com/Shopify/cli-ui) - CLI tooling framework with simple interactive widgets
 * [huacnlee/rails-settings-cached](https://github.com/huacnlee/rails-settings-cached) - Global settings for your Rails application.
-* [ging/social_stream](https://github.com/ging/social_stream) - A framework for building distributed social network websites
-* [passbolt/passbolt_docker](https://github.com/passbolt/passbolt_docker) - Get started with Passbolt CE using docker!
 * [envygeeks/jekyll-assets](https://github.com/envygeeks/jekyll-assets) - :art: Asset pipelines for Jekyll.
+* [ging/social_stream](https://github.com/ging/social_stream) - A framework for building distributed social network websites
+* [red-data-tools/pycall.rb](https://github.com/red-data-tools/pycall.rb) - Calling Python functions from the Ruby language
 * [jquery-ui-rails/jquery-ui-rails](https://github.com/jquery-ui-rails/jquery-ui-rails) - jQuery UI for the Rails asset pipeline
 * [moneta-rb/moneta](https://github.com/moneta-rb/moneta) - a unified interface to key/value stores
 * [notahat/machinist](https://github.com/notahat/machinist) - Fixtures aren't fun. Machinist is.
-* [kciter/awesome-style-guide](https://github.com/kciter/awesome-style-guide) - A list of awesome style guide.
 * [fxn/tkn](https://github.com/fxn/tkn) - Terminal Keynote - A hack for terminal-based talks *(archived)*
+* [kciter/awesome-style-guide](https://github.com/kciter/awesome-style-guide) - A list of awesome style guide.
 * [jeffreywildman/homebrew-virt-manager](https://github.com/jeffreywildman/homebrew-virt-manager) - A set of homebrew formulae to install virt-manager and virt-viewer on MAC OSX
 * [tweetstream/tweetstream](https://github.com/tweetstream/tweetstream) - A simple EventMachine-based library for consuming Twitter's Streaming API.
 * [sunaku/tamzen-font](https://github.com/sunaku/tamzen-font) - 💌 Bitmapped programming font, based on Tamsyn
@@ -1692,44 +1696,44 @@ A curated list of awesome Ruby frameworks, libraries and software.
 * [brianmario/charlock_holmes](https://github.com/brianmario/charlock_holmes) - Character encoding detection, brought to you by ICU
 * [tomgi/git_stats](https://github.com/tomgi/git_stats) - GitStats is a git repository statistics generator.
 * [nickjj/docker-rails-example](https://github.com/nickjj/docker-rails-example) - A production ready example Rails app that's using Docker and Docker Compose.
-* [thoughtbot/hotwire-example-template](https://github.com/thoughtbot/hotwire-example-template) - A collection of branches that transmit HTML over the wire.
+* [Lightricks/Kintsugi](https://github.com/Lightricks/Kintsugi) - A tool to automatically resolve Git conflicts that occur in Xcode project files
 * [CocoaPods/cocoapods-deintegrate](https://github.com/CocoaPods/cocoapods-deintegrate) - A CocoaPods plugin to remove and de-integrate CocoaPods from your project.
 * [brynary/rack-bug](https://github.com/brynary/rack-bug) - Debugging toolbar for Rack applications implemented as middleware
-* [Lightricks/Kintsugi](https://github.com/Lightricks/Kintsugi) - A tool to automatically resolve Git conflicts that occur in Xcode project files
 * [mattbrictson/rails-template](https://github.com/mattbrictson/rails-template) - My former app template for Rails 7. All recommendations you see here have been moved to https://github.com/mattbrictson/nextgen *(archived)*
+* [thoughtbot/hotwire-example-template](https://github.com/thoughtbot/hotwire-example-template) - A collection of branches that transmit HTML over the wire.
 * [berkshelf/berkshelf](https://github.com/berkshelf/berkshelf) - A Chef Cookbook manager
+* [MeetYouDevs/cocoapods-imy-bin](https://github.com/MeetYouDevs/cocoapods-imy-bin)
 * [nikolalsvk/render_async](https://github.com/nikolalsvk/render_async) - render_async lets you include pages asynchronously with AJAX
 * [rails/mission_control-jobs](https://github.com/rails/mission_control-jobs) - Dashboard and Active Job extensions to operate and troubleshoot background jobs
-* [MeetYouDevs/cocoapods-imy-bin](https://github.com/MeetYouDevs/cocoapods-imy-bin)
 * [amro/gibbon](https://github.com/amro/gibbon) - Gibbon is an API wrapper for MailChimp's API
-* [rgeo/rgeo](https://github.com/rgeo/rgeo) - Geospatial data library for Ruby
 * [fakefs/fakefs](https://github.com/fakefs/fakefs) - A fake filesystem. Use it in your tests.
+* [rgeo/rgeo](https://github.com/rgeo/rgeo) - Geospatial data library for Ruby
 * [fgrehm/vagrant-cachier](https://github.com/fgrehm/vagrant-cachier) - Caffeine reducer *(archived)*
 * [PGYER/fir-cli](https://github.com/PGYER/fir-cli) - fir.im(betaqr.com) command-line interface
 * [hypriot/image-builder-rpi](https://github.com/hypriot/image-builder-rpi) - SD card image for Raspberry Pi with Docker: HypriotOS *(archived)*
 * [Shopify/shopify-cli](https://github.com/Shopify/shopify-cli) - Shopify CLI helps you build against the Shopify platform faster. *(archived)*
-* [iobridge/thingspeak](https://github.com/iobridge/thingspeak) - ThingSpeak is an open source “Internet of Things” application and API to store and retrieve data from things using HTTP over the Internet or via a Local Area Network. With ThingSpeak, you can create sensor logging applications, location tracking applications, and a social network of things with status updates.
 * [seatgeek/soulmate](https://github.com/seatgeek/soulmate) - Unmaintained, use Soulheart! *(archived)*
-* [haml/haml-rails](https://github.com/haml/haml-rails) - let your Gemfile do the talking
-* [rails/propshaft](https://github.com/rails/propshaft) - Deliver assets for Rails
+* [iobridge/thingspeak](https://github.com/iobridge/thingspeak) - ThingSpeak for IoT Projects Data collection in the cloud with advanced data analysis using MATLAB. *(archived)*
+* [alphagov/whitehall](https://github.com/alphagov/whitehall) - Publishes government content on GOV.UK
 * [defunkt/cijoe](https://github.com/defunkt/cijoe) - CI Joe is a fun Continuous Integration server. Unmaintained.
 * [radar/by_star](https://github.com/radar/by_star) - Lets you find ActiveRecord + Mongoid objects by year, month, fortnight, week and more!
-* [alphagov/whitehall](https://github.com/alphagov/whitehall) - Publishes government content on GOV.UK
+* [haml/haml-rails](https://github.com/haml/haml-rails) - let your Gemfile do the talking
 * [aws/opsworks-cookbooks](https://github.com/aws/opsworks-cookbooks) - Chef Cookbooks for the AWS OpsWorks Service *(archived)*
 * [caged/gitnub](https://github.com/caged/gitnub) - A Gitk-like application written in RubyCocoa that looks like it belongs on a Mac. See the wiki for downloads and screenshots.
-* [rails/solid_cache](https://github.com/rails/solid_cache) - A database-backed ActiveSupport::Cache::Store
+* [rails/propshaft](https://github.com/rails/propshaft) - Deliver assets for Rails
 * [shayonj/pg_easy_replicate](https://github.com/shayonj/pg_easy_replicate) - Easily setup logical replication and switchover to new database with minimal downtime
 * [jfirebaugh/konacha](https://github.com/jfirebaugh/konacha) - Test your Rails application's JavaScript with the mocha test framework and chai assertion library
+* [rails/solid_cache](https://github.com/rails/solid_cache) - A database-backed ActiveSupport::Cache::Store
 * [romainbutteaud/Kaffeine](https://github.com/romainbutteaud/Kaffeine) - Keeping free Heroku apps awake.
 * [igrigorik/em-synchrony](https://github.com/igrigorik/em-synchrony) - Fiber aware EventMachine clients and convenience classes
 * [k0kubun/md2key](https://github.com/k0kubun/md2key) - Convert markdown to keynote
 * [nov/fb_graph](https://github.com/nov/fb_graph) - This gem doesn't support FB Graph API v2.0+. Please use fb_graph2 gem instead.
-* [phusion/juvia](https://github.com/phusion/juvia) - A commenting server similar to Disqus and IntenseDebate. *(archived)*
-* [composite-primary-keys/composite_primary_keys](https://github.com/composite-primary-keys/composite_primary_keys) - Composite Primary Keys support for Active Record
-* [technoweenie/attachment_fu](https://github.com/technoweenie/attachment_fu) - Treat an ActiveRecord model as a file attachment, storing its patch, size, content type, etc.
-* [mattheworiordan/capybara-screenshot](https://github.com/mattheworiordan/capybara-screenshot) - Automatically save screen shots when a Capybara scenario fails
 * [GliaX/Stethoscope](https://github.com/GliaX/Stethoscope) - A research-validated stethoscope whose plans are available Freely and openly. The cost of the entire stethoscope is between $2.5 to $5 to produce
+* [phusion/juvia](https://github.com/phusion/juvia) - A commenting server similar to Disqus and IntenseDebate. *(archived)*
 * [R3dy/capsulecorp-pentest](https://github.com/R3dy/capsulecorp-pentest) - Vagrant VirtualBox environment for conducting an internal network penetration test
+* [technoweenie/attachment_fu](https://github.com/technoweenie/attachment_fu) - Treat an ActiveRecord model as a file attachment, storing its patch, size, content type, etc.
+* [composite-primary-keys/composite_primary_keys](https://github.com/composite-primary-keys/composite_primary_keys) - Composite Primary Keys support for Active Record
+* [mattheworiordan/capybara-screenshot](https://github.com/mattheworiordan/capybara-screenshot) - Automatically save screen shots when a Capybara scenario fails
 * [noraj/haiti](https://github.com/noraj/haiti) - :key: Hash type identifier (CLI & lib)
 * [Parallels/vagrant-parallels](https://github.com/Parallels/vagrant-parallels) - Vagrant Parallels Provider
 * [SciRuby/sciruby](https://github.com/SciRuby/sciruby) - Tools for scientific computation in Ruby
